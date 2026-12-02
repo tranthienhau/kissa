@@ -1,0 +1,121 @@
+# Stills for the README: one per key screen, taken at the top of each screen once its content
+# is visible. Real taps on testIDs (no deep links). No clearState: the warm-up launch reset it.
+# The player clock ticks every second, so taps on the player cap the settle wait.
+appId: com.kissa.app
+---
+- launchApp
+- runFlow:
+    when:
+      visible: ".*isn't responding.*"
+    commands:
+      - tapOn: "Wait"
+- extendedWaitUntil:
+    visible: "Start watching"
+    timeout: 60000
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 01-welcome
+- tapOn:
+    id: "start-watching"
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 02-home
+- tapOn:
+    id: "featured"
+- extendedWaitUntil:
+    visible:
+      id: "play-series"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 03-series-detail
+- tapOn:
+    id: "detail-back"
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- tapOn:
+    id: "continue-bride"
+- extendedWaitUntil:
+    visible: "Swipe up for EP 11"
+    timeout: 15000
+- takeScreenshot: 04-player
+- tapOn:
+    id: "open-episodes"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible:
+      id: "episodes-sheet"
+    timeout: 15000
+- takeScreenshot: 05-episodes
+- tapOn:
+    id: "ep-tile-11"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible:
+      id: "unlock-coins"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 06-unlock
+- tapOn:
+    id: "sheet-close"
+    waitToSettleTimeoutMs: 1500
+- tapOn:
+    id: "player-back"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- tapOn:
+    id: "coin-pill"
+- extendedWaitUntil:
+    visible:
+      id: "buy-coins"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 07-coin-store
+- tapOn:
+    id: "coins-back"
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- tapOn:
+    id: "tab-rewards"
+- extendedWaitUntil:
+    visible:
+      id: "check-in"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 08-rewards
+- tapOn:
+    id: "tab-my-list"
+- extendedWaitUntil:
+    visible:
+      id: "seg-saved"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 09-my-list
+- tapOn:
+    id: "tab-profile"
+- extendedWaitUntil:
+    visible: "Sunita Sharma"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 10-profile
+- tapOn:
+    id: "profile-vip"
+- extendedWaitUntil:
+    visible:
+      id: "start-vip"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- takeScreenshot: 11-vip

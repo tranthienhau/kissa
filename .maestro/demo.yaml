@@ -1,0 +1,86 @@
+# Paced walkthrough for screenshots/demo.gif: 10 taps / swipes, about 30 s of script. Maestro
+# records the screen itself (startRecording after the welcome screen is up), so JVM start-up and
+# the dialog guard are not in the video. No clearState: the warm-up launch already reset the app.
+# The core loop: continue a series at the last free episode, swipe into the paywall, unlock EP 11
+# with a server-verified rewarded ad, swipe again and unlock EP 12 with coins, check the episode
+# grid, then the daily check-in.
+appId: com.kissa.app
+---
+- launchApp
+- runFlow:
+    when:
+      visible: ".*isn't responding.*"
+    commands:
+      - tapOn: "Wait"
+- extendedWaitUntil:
+    visible: "Start watching"
+    timeout: 60000
+- startRecording: demo
+- tapOn:
+    id: "start-watching"
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- tapOn:
+    id: "continue-bride"
+- extendedWaitUntil:
+    visible: "Swipe up for EP 11"
+    timeout: 15000
+- swipe:
+    direction: UP
+    duration: 400
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible:
+      id: "watch-ad"
+    timeout: 15000
+- tapOn:
+    id: "watch-ad"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible: "Swipe up for EP 12"
+    timeout: 25000
+- swipe:
+    direction: UP
+    duration: 400
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible:
+      id: "unlock-coins"
+    timeout: 15000
+- tapOn:
+    id: "unlock-coins"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible: "Swipe up for EP 13"
+    timeout: 15000
+- tapOn:
+    id: "open-episodes"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible:
+      id: "episodes-sheet"
+    timeout: 15000
+- tapOn:
+    id: "sheet-close"
+    waitToSettleTimeoutMs: 1500
+- tapOn:
+    id: "player-back"
+    waitToSettleTimeoutMs: 1500
+- extendedWaitUntil:
+    visible: "Continue watching"
+    timeout: 15000
+- tapOn:
+    id: "tab-rewards"
+- extendedWaitUntil:
+    visible:
+      id: "check-in"
+    timeout: 15000
+- tapOn:
+    id: "check-in"
+- extendedWaitUntil:
+    visible: "Checked in - come back tomorrow"
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 2000
+- stopRecording
