@@ -30,7 +30,7 @@ export function Poster({ s, width, onPress, rank, showProgress, testID }: { s: S
 
 const styles = StyleSheet.create({
   fade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '45%' },
-  // Rank sits on a solid bubble: a text shadow (Android setShadowLayer) crashed the capture emulator.
+  // Rank sits on a solid bubble so it reads on any poster.
   rankBox: { position: 'absolute', left: 8, top: 8, minWidth: 36, height: 40, borderRadius: 10, backgroundColor: colors.bubble, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
   rank: { fontFamily: font.display, fontSize: 26, lineHeight: 32, color: colors.white },
   count: { position: 'absolute', left: 8, bottom: 8, backgroundColor: colors.bubble, borderRadius: radius.pill, paddingHorizontal: 10, paddingVertical: 3 },

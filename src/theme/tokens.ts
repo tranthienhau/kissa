@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+
 // Tokens from design/DESIGN.md (palette P38 ultramarine pulse, token-checked for AA).
 export const colors = {
   bg: '#F4F4FC',
@@ -37,13 +39,12 @@ export const size = { display: 32, title: 20, body: 16, label: 14, caption: 13 }
 export const radius = { card: 20, control: 14, input: 12, poster: 14, sheet: 24, pill: 999 };
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32, edge: 20 };
 
-export const shadow = {
-  shadowColor: '#0C0D1F',
-  shadowOpacity: 0.06,
-  shadowRadius: 24,
-  shadowOffset: { width: 0, height: 8 },
-  elevation: 3,
-};
+// Soft shadow on iOS. Android draws a hairline border instead of elevation: the capture
+// emulator's software GPU exited as soon as Home drew its elevated cards (runs 1-6).
+export const shadow = Platform.select({
+  ios: { shadowColor: '#0C0D1F', shadowOpacity: 0.06, shadowRadius: 24, shadowOffset: { width: 0, height: 8 } },
+  default: { borderWidth: 1, borderColor: '#DCDDF0' },
+}) as object;
 
 // Full-bleed layer for photos and gradients. Explicit edges + size: StyleSheet.absoluteFill
 // did not size <Image> on Android here (the welcome photo only covered the top third).
