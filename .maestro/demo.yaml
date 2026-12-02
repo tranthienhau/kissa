@@ -26,9 +26,12 @@ appId: com.kissa.app
 - extendedWaitUntil:
     visible: "Swipe up for EP 11"
     timeout: 15000
+# A long drag (85% -> 10% of the height): a default centre swipe was under half a page and
+# the pager snapped back to the same episode (run 7).
 - swipe:
-    direction: UP
-    duration: 400
+    start: 50%, 85%
+    end: 50%, 10%
+    duration: 300
     waitToSettleTimeoutMs: 1500
 - extendedWaitUntil:
     visible:
@@ -40,9 +43,12 @@ appId: com.kissa.app
 - extendedWaitUntil:
     visible: "Swipe up for EP 12"
     timeout: 25000
+# A long drag (85% -> 10% of the height): a default centre swipe was under half a page and
+# the pager snapped back to the same episode (run 7).
 - swipe:
-    direction: UP
-    duration: 400
+    start: 50%, 85%
+    end: 50%, 10%
+    duration: 300
     waitToSettleTimeoutMs: 1500
 - extendedWaitUntil:
     visible:
