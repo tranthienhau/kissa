@@ -9,7 +9,7 @@ import { T } from './Text';
 
 // Shared nav from DESIGN.md: exactly Home, Rewards, My List, Profile; active = ultramarine.
 const TABS: Record<string, { label: Key; icon: IconName }> = {
-  index: { label: 'home', icon: 'home' },
+  home: { label: 'home', icon: 'home' },
   rewards: { label: 'rewards', icon: 'gift' },
   'my-list': { label: 'myList', icon: 'bookmark' },
   profile: { label: 'profile', icon: 'user' },
