@@ -67,9 +67,10 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_6
-          ram-size: 4096M   # kissa: the 2 GB default emulator died when Home decoded its posters (run 1)
-          heap-size: 576M
-          emulator-options: -no-window -gpu swiftshader_indirect -feature -Vulkan -no-snapshot -noaudio -no-boot-anim   # kissa: Vulkan off, the emulator died 3 runs in a row
+          # Pinned to emulator 37.2.13 (last green capture, 2026-11-09). 37.3.10 on the newer runner
+          # image exited by itself a few seconds after the first screenshot in 4 runs in a row.
+          emulator-build: 16740729
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           disable-animations: true
           script: bash .github/scripts/capture-emulator.sh expo
 
