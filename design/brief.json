@@ -1,0 +1,380 @@
+{
+  "title": "Kissa",
+  "slug": "kissa",
+  "domain": "media",
+  "style": "bright",
+  "allow3D": false,
+  "features": [
+    "Vertical full-screen player for 1 to 1.5 minute drama episodes, swipe up for the next episode",
+    "First 10 episodes of every series free, later episodes locked",
+    "Unlock an episode with coins, a VIP subscription or a rewarded ad",
+    "Coin store with coin packs and bonus coins (store billing, simulated)",
+    "VIP weekly and monthly subscription paywall",
+    "Rewards: daily check-in streak and watch-an-ad for coins (server-verified reward, simulated)",
+    "Home feed: featured series, continue watching, trending and genre rows",
+    "Series detail with synopsis, tags and the episode grid with lock states",
+    "My List: saved series and watch history",
+    "Profile: coin balance, VIP status, Hindi/English language and large-text setting for easier reading",
+    "Like, save and share on every episode"
+  ],
+  "screenCount": 13,
+  "bannedTerms": [
+    "Netflix",
+    "TikTok",
+    "YouTube",
+    "ReelShort",
+    "DramaBox",
+    "crypto",
+    "NFT",
+    "betting",
+    "AI-generated"
+  ],
+  "sharedComponents": {
+    "bottomTabBar": {
+      "tabs": [
+        "Home",
+        "Rewards",
+        "My List",
+        "Profile"
+      ],
+      "icons": [
+        "house",
+        "gift",
+        "bookmark",
+        "user-circle"
+      ],
+      "note": "Flat white bar, 4 tabs in this exact order. Active tab icon + label in accent #3F4BFF, inactive in text.tertiary. Labels 13px. Reused verbatim on every nav-bearing screen."
+    },
+    "statusBar": "Coin balance pill: white pill with a gold coin icon (#FFD166 disc with dark outline) and the balance number in text.primary 14/700, e.g. '120'. Same pill top-right on Home, Rewards, Coin store and the unlock sheet. Episode lock badge: small dark translucent pill with a lock icon + 'EP 11'.",
+    "controls": "Primary button: pill 52px tall, accentFill #3F4BFF, white 16/600 label, pressed darker, disabled 40% opacity. Secondary button: pill, white fill, 1.5px accent border, accent label. Gold button (VIP / coins): pill, support #FFD166 fill with dark #0C0D1F 16/700 label. Card: 20px radius, white, soft shadow. Chip: pill, accentTint fill, accent text 13/600. Poster tile: 3:4 real photo, 14px radius, episode count chip bottom-left."
+  },
+  "screens": [
+    {
+      "name": "welcome",
+      "purpose": "First run: what the app is, pick language, start watching",
+      "content": "Full-bleed real photo of an elegant Indian woman in a silk saree looking over her shoulder in a candle-lit haveli courtyard, cinematic. Dark gradient overlay at the bottom (designSystem gradient). Small app logo mark at top. Headline in display font 'Stories that stay with you'. Sub 'Short drama episodes, 1 minute each. First 10 episodes free.' Language segmented control 'English | Hindi' (English selected). Primary pill 'Start watching', text link 'I already have an account'.",
+      "group": "onboarding",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "home",
+      "purpose": "Browse series: featured hero, continue watching, trending, genres",
+      "content": "Header: app wordmark 'Kissa' left in display font, search icon and the coin balance pill '120' right. Genre chips row: All (selected), Romance, Family, Revenge, Billionaire, Village. Featured hero card (16:10 real photo of a bride and groom in a tense moment at a lavish wedding, gradient bottom) with title 'The Bride Who Came Back', '60 episodes', chip 'NEW', primary pill 'Play EP 1'. Row 'Continue watching' with two wide cards showing a progress bar and 'EP 7 of 48'. Row 'Trending in India' with 3:4 poster tiles numbered 1, 2, 3 with titles 'Mother-in-Law's Secret', 'Second Wife', 'Millionaire in Disguise'.",
+      "group": "core",
+      "nav": "Home",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "player",
+      "purpose": "Watch an episode full-screen vertically, swipe up for the next",
+      "content": "Full-bleed vertical real video frame: an Indian woman in her 40s in a green saree confronting a man in a kurta in a grand living room, dramatic light. Top: back chevron, series title 'The Bride Who Came Back', 'EP 3 / 60' pill. Right rail of round dark translucent buttons with white icons and counts: heart '24.1K', bookmark 'Save', share 'Share', list 'Episodes'. Bottom: caption in large readable white text on dark translucent bubble 'Meera finally learns who sent the letter...', thin progress scrubber in accent, '0:42 / 1:18'. Small hint 'Swipe up for EP 4'.",
+      "group": "core",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "episodes-sheet",
+      "purpose": "Pick an episode; see which are free and which are locked",
+      "content": "Dimmed player frame behind a white bottom sheet with grab handle. Title 'The Bride Who Came Back', sub '60 episodes - EP 1 to 10 free'. Range tabs '1-30' (selected) and '31-60'. A grid of 30 numbered square tiles (6 per row): 1-10 white tiles with numbers, tile 3 highlighted accent as now playing, 11-30 tinted tiles with small lock icons. Legend row: 'Free' and 'Locked' with icons.",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "unlock-sheet",
+      "purpose": "Unlock a locked episode with coins, an ad or VIP",
+      "content": "Blurred player frame behind a white bottom sheet. Lock icon in a gold circle. Title 'Unlock Episode 11', sub 'You have watched all 10 free episodes'. Coin balance pill 'Balance 120'. Three option cards stacked: 1) 'Unlock with 30 coins' with gold coin icon and primary pill 'Unlock'; 2) 'Watch a short ad' 'Free, 3 left today' with play icon and secondary pill 'Watch ad'; 3) gold VIP card 'Go VIP - all episodes unlocked' 'from Rs 199 / week' gold button 'Join VIP'. Checkbox row 'Auto-unlock next episodes'.",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "coin-store",
+      "purpose": "Buy coin packs through store billing",
+      "content": "Header with back arrow, title 'Get coins', coin balance pill '120'. Hero card on gradient: 'First top-up bonus +50%'. Grid of 6 coin pack cards (2 columns): 100 coins Rs 49; 300 coins +30 bonus Rs 129; 500 coins +80 bonus Rs 199 (chip 'Popular'); 1000 coins +200 bonus Rs 399; 2000 coins +500 bonus Rs 749; 5000 coins +1500 bonus Rs 1,799 (chip 'Best value'). Each with gold coin stack icon. Selected card has accent border. Footer note 14px 'Payments go through Google Play or the App Store. Coins never expire.' Primary pill 'Buy 500 coins - Rs 199'.",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "vip",
+      "purpose": "Subscribe to VIP for unlimited episodes",
+      "content": "Top hero: real photo collage of a romantic couple on a rooftop at dusk with gold accents, dark gradient. Crown icon, title 'Kissa VIP', sub 'Every episode unlocked. No ads.'. Benefit list with check icons: 'All episodes of every series', 'No ads', 'New series 24 hours early', 'HD playback'. Plan cards: Weekly Rs 199 / week; Monthly Rs 599 / month with chip 'Save 30%' (selected, accent border); Yearly Rs 4,999 / year. Gold button 'Start VIP'. Small 14px legal text 'Renews automatically. Cancel anytime in store settings. Restore purchase'.",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "rewards",
+      "purpose": "Earn free coins: daily check-in and rewarded ads",
+      "content": "Header 'Rewards' + coin balance pill '120'. Focal card on gradient: 'Day 3 streak' large number, row of 7 day circles Day 1-7 with coin amounts 5, 5, 10, 10, 15, 20, 40; days 1-2 checked, day 3 highlighted; primary pill 'Check in +10'. Card 'Watch ads, earn coins' with progress '2 of 5 today' and secondary pill 'Watch ad +15'. Task list rows with gold coin amounts: 'Turn on notifications +20' (Go), 'Watch 3 episodes today +15' (2/3), 'Share a series with a friend +10' (Go).",
+      "group": "core",
+      "nav": "Rewards",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "series-detail",
+      "purpose": "Learn about a series before watching",
+      "content": "Top: 3:4 poster real photo of a young Indian woman in a red bridal lehenga holding a letter, looking worried, with back arrow overlay. Title 'The Bride Who Came Back' in display font, meta '60 episodes - Romance - Revenge - Hindi', rating '4.8' with star, '2.1M views'. Synopsis paragraph: 'Abandoned on her wedding night, Meera returns five years later as the new owner of the family business. Now she wants the truth.' Buttons: primary pill 'Play EP 1', secondary round 'Save'. Episode strip 1-10 with play icons and 'Free' chips, then 11, 12 with lock icons. Row 'You may also like' with 3 posters.",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "my-list",
+      "purpose": "See saved series and recently watched",
+      "content": "Header 'My List'. Segmented control 'Saved | History' (Saved selected). Grid of 3:4 real photo posters 2 columns with titles 'The Bride Who Came Back' (EP 3 / 60), 'Second Wife' (EP 12 / 72), 'Mother-in-Law's Secret' (EP 1 / 50), 'Millionaire in Disguise' (New episodes chip). Each with a progress bar.",
+      "group": "core",
+      "nav": "My List",
+      "states": [
+        "default",
+        "empty"
+      ]
+    },
+    {
+      "name": "my-list-empty",
+      "purpose": "Empty state of My List on first run",
+      "content": "Header 'My List'. Segmented control 'Saved | History'. Centered real photo of a cosy sofa with a cushion and a cup of chai beside a phone on a side table, warm light, in a rounded card. Title 'Nothing saved yet', sub 'Tap Save on any series to keep it here.' Primary pill 'Browse series'.",
+      "group": "core",
+      "nav": "My List",
+      "states": [
+        "empty"
+      ]
+    },
+    {
+      "name": "profile",
+      "purpose": "Account, balance, VIP status and reading comfort settings",
+      "content": "Header 'Profile'. Card: real photo avatar of Sunita Sharma, Indian woman in her 50s, warm smile, name 'Sunita Sharma', 'Guest account' chip, button 'Sign in with phone'. Wallet card on gradient: coin balance '120 coins' large, secondary 'Top up' button; VIP row 'Not a member' with gold 'Join VIP' button. Settings list rows with icons: 'Language - English', 'Large text' toggle ON, 'New episode alerts' toggle ON, 'Purchase history', 'Restore purchases', 'Help and feedback'.",
+      "group": "settings",
+      "nav": "Profile",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "search",
+      "purpose": "Find a series by name or genre",
+      "content": "Search input with magnifier 'Search drama, actor or genre' with typed text 'bride'. Recent searches chips: 'revenge', 'mother-in-law', 'village love'. Results list rows: 3:4 poster thumbnail, title, '60 episodes - Romance', small 'Free 1-10' chip: 'The Bride Who Came Back', 'Runaway Bride of Jaipur', 'The Bride's Revenge'. Section 'Browse genres' with 4 photo tiles Romance, Family, Revenge, Village.",
+      "group": "core",
+      "nav": "Home",
+      "states": [
+        "default"
+      ]
+    }
+  ],
+  "designSystem": {
+    "variant": "P38",
+    "theme": "light",
+    "frame": "393x852, top inset 59px, bottom inset 34px",
+    "color": {
+      "background": "#F4F4FC",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#ECECF8",
+      "accent": "#3F4BFF",
+      "accentFill": "#3F4BFF",
+      "accentTint": "#E6E8FF",
+      "accentPressed": "#3742E0",
+      "support": "#FFD166",
+      "text": {
+        "primary": "#0C0D1F",
+        "secondary": "#45475F",
+        "tertiary": "#6A6C85"
+      },
+      "border": "#DCDDF0",
+      "success": "#16A34A",
+      "warning": "#D97706",
+      "danger": "#DC2626",
+      "gradient": [
+        "#3F4BFF",
+        "#3742E0"
+      ],
+      "statusOn": {
+        "warning": {
+          "fg": "#A75906",
+          "tint": "#FAEFE1"
+        },
+        "success": {
+          "fg": "#0E7C3A",
+          "tint": "#E3F4E9"
+        },
+        "danger": {
+          "fg": "#CE2020",
+          "tint": "#FBE5E5"
+        },
+        "info": {
+          "fg": "#3F4BFF",
+          "tint": "#E8E9FF"
+        }
+      },
+      "supportStrong": "#C58500",
+      "borderStrong": "#8B92BE"
+    },
+    "type": {
+      "fontFamily": "Kumbh Sans",
+      "displayFamily": "Anton",
+      "numeralFamily": "Kumbh Sans (tabular)",
+      "display": "32 / 700 / -0.01em",
+      "title": "20 / 600",
+      "body": "16 / 400",
+      "label": "14 / 500",
+      "caption": "13 / 500",
+      "minSize": "12px (13px chips and tags, 14px safety or legal text)",
+      "scaleRule": "Use only the 5 declared sizes (display, title, body, label, caption)."
+    },
+    "radius": {
+      "card": 20,
+      "control": 14,
+      "input": 12,
+      "pill": 999
+    },
+    "spacing": "8pt scale (4, 8, 12, 16, 24, 32); screen edge 20px",
+    "elevation": "card = 0 1px 2px rgba(12,13,31,.04) + 0 8px 24px rgba(12,13,31,.06)",
+    "icons": "rounded outline, 24px, 1.75 stroke, one set (Lucide style)",
+    "a11y": "Audience is women 30-60: body 16px minimum on reading text, captions over video 16px on dark translucent bubbles rgba(12,13,31,.6) with white text; white labels on accentFill only; gold support carries dark #0C0D1F labels; taps >= 48pt"
+  },
+  "tokenCheck": {
+    "results": [
+      {
+        "pair": "text.primary on background",
+        "ratio": 17.56,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.primary on surface",
+        "ratio": 19.21,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.secondary on background",
+        "ratio": 8.27,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.secondary on surface",
+        "ratio": 9.05,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.tertiary on background",
+        "ratio": 4.69,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.tertiary on surface",
+        "ratio": 5.13,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "white label on accentFill (buttons)",
+        "ratio": 5.73,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "accentFill text on accentTint (chips, selected)",
+        "ratio": 4.74,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "accentFill as link text on background",
+        "ratio": 5.24,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "white on hero gradient (both stops)",
+        "ratio": 5.73,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "warning text on its tint and on surface",
+        "ratio": 2.81,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#A75906",
+        "after": 4.54
+      },
+      {
+        "pair": "success text on its tint and on surface",
+        "ratio": 2.89,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#0E7C3A",
+        "after": 4.64
+      },
+      {
+        "pair": "danger text on its tint and on surface",
+        "ratio": 4.01,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#CE2020",
+        "after": 4.53
+      },
+      {
+        "pair": "support as chart line / icon on surface (non-text 3:1)",
+        "ratio": 1.44,
+        "target": 3.0,
+        "pass": false,
+        "fixedTo": "#C58500",
+        "after": 3.12
+      },
+      {
+        "pair": "input / control border on surface (non-text 3:1)",
+        "ratio": 1.34,
+        "target": 3.0,
+        "pass": false,
+        "fixedTo": "#8B92BE",
+        "after": 3.02
+      }
+    ],
+    "changed": {},
+    "passed": true
+  }
+}

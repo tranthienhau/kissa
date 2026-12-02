@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Kumbh+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "text-secondary": "#45475F",
+          "primary-fixed-dim": "#bec2ff",
+          "surface-alt": "#ECECF8",
+          "text-tertiary": "#6A6C85",
+          "on-primary-fixed-variant": "#0e18e2",
+          "danger-bg": "#FBE5E5",
+          "on-background": "#1a1b25",
+          "inverse-surface": "#2f2f3a",
+          "on-tertiary-container": "#ffded4",
+          "secondary-container": "#5561fc",
+          "on-surface": "#1a1b25",
+          "warning-bg": "#FAEFE1",
+          "danger": "#CE2020",
+          "tertiary-fixed-dim": "#ffb59d",
+          "surface-container": "#eeecfb",
+          "primary": "#1e28e8",
+          "on-tertiary-fixed-variant": "#832700",
+          "warning": "#A75906",
+          "tertiary-fixed": "#ffdbd0",
+          "inverse-on-surface": "#f1effe",
+          "on-tertiary-fixed": "#390c00",
+          "on-secondary-container": "#fffbff",
+          "secondary-fixed": "#e0e0ff",
+          "surface-container-highest": "#e3e1ef",
+          "text-primary": "#0C0D1F",
+          "on-primary": "#ffffff",
+          "outline-variant": "#c5c5d9",
+          "primary-fixed": "#e0e0ff",
+          "surface": "#FFFFFF",
+          "on-primary-fixed": "#00026c",
+          "surface-bright": "#fbf8ff",
+          "secondary": "#3a45e2",
+          "on-secondary-fixed-variant": "#1e28ce",
+          "surface-variant": "#e3e1ef",
+          "accent-tint": "#E6E8FF",
+          "success": "#0E7C3A",
+          "inverse-primary": "#bec2ff",
+          "support-strong": "#C58500",
+          "surface-dim": "#dad8e7",
+          "success-bg": "#E3F4E9",
+          "border": "#DCDDF0",
+          "tertiary-container": "#b93a00",
+          "on-surface-variant": "#454556",
+          "surface-tint": "#3541f7",
+          "on-primary-container": "#e3e3ff",
+          "on-secondary-fixed": "#00036b",
+          "surface-container-high": "#e9e6f5",
+          "surface-container-low": "#f4f2ff",
+          "on-secondary": "#ffffff",
+          "control-border": "#8B92BE",
+          "primary-container": "#3f4bff",
+          "on-error-container": "#93000a",
+          "surface-container-lowest": "#ffffff",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "support-gold": "#FFD166",
+          "error": "#ba1a1a",
+          "on-tertiary": "#ffffff",
+          "outline": "#757588",
+          "background": "#F4F4FC",
+          "secondary-fixed-dim": "#bec2ff",
+          "tertiary": "#902b00"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xs": "4px",
+          "margin": "20px",
+          "space-2xl": "32px",
+          "space-lg": "16px",
+          "space-xl": "24px",
+          "space-sm": "8px",
+          "gutter": "12px",
+          "space-md": "12px"
+        },
+        "fontFamily": {
+          "display": ["Anton"],
+          "title": ["Kumbh Sans"],
+          "body": ["Kumbh Sans"],
+          "caption": ["Kumbh Sans"],
+          "label": ["Kumbh Sans"]
+        },
+        "fontSize": {
+          "display": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+          "title": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "body": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "caption": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+          "label": ["14px", {"lineHeight": "20px", "fontWeight": "500"}]
+        }
+      }
+    }
+  }</script><style>@layer base { html, body { width: 100%; min-height: 100%; margin: 0; padding: 0; } body { overscroll-behavior-y: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body text-body text-text-primary min-h-screen flex flex-col antialiased"><main class="flex-1 flex flex-col relative w-full bg-background pt-safe pb-safe min-h-screen"><div class="flex flex-col w-full px-margin pb-32">
+<!-- Top Navigation Header -->
+<header class="flex items-center justify-between w-full py-space-md">
+<div class="flex items-center gap-space-sm">
+<button aria-label="Go back" class="w-12 h-12 rounded-full bg-surface shadow-sm flex items-center justify-center text-text-primary active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-title text-title text-text-primary font-bold tracking-tight">Get Coins</h1>
+</div>
+<!-- User Coin Balance Pill -->
+<div class="flex items-center gap-1.5 bg-surface px-3 py-1.5 rounded-full shadow-sm">
+<svg class="w-5 h-5 flex-shrink-0" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" fill="#FFD166" r="10"></circle>
+<circle cx="12" cy="12" fill="#FFD166" r="7.5" stroke="#C58500" stroke-width="1.2"></circle>
+<path d="M12 7V17M9.5 9.5H13.5C14.3284 9.5 15 10.1716 15 11C15 11.8284 14.3284 12.5 13.5 12.5H10.5C9.67157 12.5 9 13.1716 9 14C9 14.8284 9.67157 15.5 10.5 15.5H14.5" stroke="#C58500" stroke-linecap="round" stroke-width="1.4"></path>
+</svg>
+<span class="font-label text-label font-bold text-text-primary">120 Coins</span>
+</div>
+</header>
+<!-- Limited Time Offer Hero Banner -->
+<section class="relative w-full rounded-[20px] bg-gradient-to-r from-primary-container to-secondary p-5 text-on-primary shadow-md overflow-hidden mt-space-sm">
+<div class="relative z-10 flex flex-col max-w-[65%]">
+<span class="inline-flex items-center gap-1 w-max px-2.5 py-0.5 rounded-full bg-support-gold text-on-surface font-caption text-caption font-bold tracking-wide uppercase mb-2 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+        Limited Offer
+      </span>
+<h2 class="font-display text-display uppercase leading-tight tracking-wider text-on-primary">
+        First Top-Up<br/><span class="text-support-gold">+50% Bonus</span>
+</h2>
+<p class="font-label text-label text-on-primary-container font-medium mt-1">
+        Extra coins automatically credited to your account today.
+      </p>
+</div>
+<!-- 2D Graphic Medallion Accent -->
+<div class="absolute -right-3 -bottom-4 w-32 h-32 flex items-center justify-center pointer-events-none">
+<svg class="w-full h-full drop-shadow-md" fill="none" viewbox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+<circle cx="60" cy="60" fill="#FFD166" r="50"></circle>
+<circle cx="60" cy="60" r="42" stroke="#C58500" stroke-dasharray="4 2" stroke-width="2.5"></circle>
+<circle cx="60" cy="60" fill="#FFE599" r="34" stroke="#C58500" stroke-width="2"></circle>
+<polygon fill="#C58500" points="60,35 67,52 85,52 71,63 76,80 60,70 44,80 49,63 35,52 53,52"></polygon>
+</svg>
+</div>
+</section>
+<!-- Section Title -->
+<div class="flex items-center justify-between mt-space-xl mb-space-sm">
+<h3 class="font-title text-title font-bold text-text-primary">Select a Pack</h3>
+<span class="font-caption text-caption font-medium text-text-tertiary">Instant unlock for unlocked episodes</span>
+</div>
+<!-- 2-Column Coin Packs Grid -->
+<div class="grid grid-cols-2 gap-space-md" id="coin-packs-container">
+<!-- Pack 1: 100 Coins -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface shadow-sm cursor-pointer transition-all active:scale-[0.98] min-h-[178px]" onclick="selectPack(100, 49, this)">
+<div class="w-full h-4"></div>
+<!-- Coin Graphic Stack (Small) -->
+<div class="relative w-12 h-10 flex items-center justify-center my-1">
+<svg class="w-10 h-10" fill="none" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="20" cy="24" fill="#C58500" rx="14" ry="7"></ellipse>
+<ellipse cx="20" cy="22" fill="#FFD166" rx="14" ry="7"></ellipse>
+<ellipse cx="20" cy="18" fill="#C58500" rx="14" ry="7"></ellipse>
+<ellipse cx="20" cy="16" fill="#FFD166" rx="14" ry="7"></ellipse>
+<circle cx="20" cy="16" fill="#C58500" r="3"></circle>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-text-primary">100</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-surface-alt flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-text-primary">Rs 49</span>
+</div>
+</div>
+<!-- Pack 2: 300 Coins + 30 Bonus -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface shadow-sm cursor-pointer transition-all active:scale-[0.98] min-h-[178px]" onclick="selectPack(300, 129, this)">
+<div class="w-full flex justify-center h-4">
+<span class="bg-accent-tint text-primary font-caption text-[11px] font-bold px-2 py-0.5 rounded-full">+30 BONUS</span>
+</div>
+<!-- Coin Graphic Stack (Medium) -->
+<div class="relative w-12 h-10 flex items-center justify-center my-1">
+<svg class="w-11 h-11" fill="none" viewbox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="22" cy="28" fill="#C58500" rx="15" ry="7"></ellipse>
+<ellipse cx="22" cy="26" fill="#FFD166" rx="15" ry="7"></ellipse>
+<ellipse cx="22" cy="21" fill="#C58500" rx="15" ry="7"></ellipse>
+<ellipse cx="22" cy="19" fill="#FFD166" rx="15" ry="7"></ellipse>
+<ellipse cx="22" cy="14" fill="#C58500" rx="15" ry="7"></ellipse>
+<ellipse cx="22" cy="12" fill="#FFE599" rx="15" ry="7"></ellipse>
+<circle cx="22" cy="12" fill="#C58500" r="3.5"></circle>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-text-primary">300</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-surface-alt flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-text-primary">Rs 129</span>
+</div>
+</div>
+<!-- Pack 3: 500 Coins + 80 Bonus (SELECTED DEFAULT) -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface-container-low shadow-md cursor-pointer transition-all active:scale-[0.98] min-h-[178px] ring-2 ring-primary" onclick="selectPack(500, 199, this)">
+<!-- Popular Badge -->
+<div class="absolute -top-2.5 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-caption text-[11px] font-bold tracking-wide uppercase shadow-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">favorite</span>
+        Popular
+      </div>
+<div class="w-full flex justify-center h-4 mt-1">
+<span class="bg-accent-tint text-primary font-caption text-[11px] font-bold px-2 py-0.5 rounded-full">+80 BONUS</span>
+</div>
+<!-- Coin Graphic Stack (Larger) -->
+<div class="relative w-14 h-12 flex items-center justify-center my-1">
+<svg class="w-12 h-12" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="24" cy="32" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="30" fill="#FFD166" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="24" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="22" fill="#FFD166" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="16" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="14" fill="#FFE599" rx="17" ry="7.5"></ellipse>
+<polygon fill="#C58500" points="24,9 26,13 30,13 27,16 28,20 24,18 20,20 21,16 18,13 22,13"></polygon>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-primary">500</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-primary flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-on-primary">Rs 199</span>
+</div>
+</div>
+<!-- Pack 4: 1000 Coins + 200 Bonus -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface shadow-sm cursor-pointer transition-all active:scale-[0.98] min-h-[178px]" onclick="selectPack(1000, 399, this)">
+<div class="w-full flex justify-center h-4">
+<span class="bg-accent-tint text-primary font-caption text-[11px] font-bold px-2 py-0.5 rounded-full">+200 BONUS</span>
+</div>
+<!-- Coin Graphic Stack -->
+<div class="relative w-14 h-12 flex items-center justify-center my-1">
+<svg class="w-12 h-12" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="24" cy="34" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="32" fill="#FFD166" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="26" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="24" fill="#FFD166" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="18" fill="#C58500" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="16" fill="#FFD166" rx="17" ry="7.5"></ellipse>
+<ellipse cx="24" cy="11" fill="#FFE599" rx="17" ry="7.5"></ellipse>
+<polygon fill="#C58500" points="24,7 26,10.5 30,10.5 27,13 28,16.5 24,14.5 20,16.5 21,13 18,10.5 22,10.5"></polygon>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-text-primary">1,000</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-surface-alt flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-text-primary">Rs 399</span>
+</div>
+</div>
+<!-- Pack 5: 2000 Coins + 500 Bonus -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface shadow-sm cursor-pointer transition-all active:scale-[0.98] min-h-[178px]" onclick="selectPack(2000, 749, this)">
+<div class="w-full flex justify-center h-4">
+<span class="bg-accent-tint text-primary font-caption text-[11px] font-bold px-2 py-0.5 rounded-full">+500 BONUS</span>
+</div>
+<!-- Coin Graphic Stack (Abundant) -->
+<div class="relative w-14 h-12 flex items-center justify-center my-1">
+<svg class="w-12 h-12" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="18" cy="30" fill="#C58500" rx="13" ry="6"></ellipse>
+<ellipse cx="18" cy="28" fill="#FFD166" rx="13" ry="6"></ellipse>
+<ellipse cx="30" cy="30" fill="#C58500" rx="13" ry="6"></ellipse>
+<ellipse cx="30" cy="28" fill="#FFD166" rx="13" ry="6"></ellipse>
+<ellipse cx="24" cy="20" fill="#C58500" rx="15" ry="6.5"></ellipse>
+<ellipse cx="24" cy="18" fill="#FFD166" rx="15" ry="6.5"></ellipse>
+<ellipse cx="24" cy="12" fill="#FFE599" rx="15" ry="6.5"></ellipse>
+<circle cx="24" cy="12" fill="#C58500" r="3.5"></circle>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-text-primary">2,000</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-surface-alt flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-text-primary">Rs 749</span>
+</div>
+</div>
+<!-- Pack 6: 5000 Coins + 1500 Bonus (Best Value) -->
+<div class="pack-card relative flex flex-col items-center justify-between p-4 rounded-[20px] bg-surface shadow-sm cursor-pointer transition-all active:scale-[0.98] min-h-[178px]" onclick="selectPack(5000, 1799, this)">
+<!-- Best Value Badge -->
+<div class="absolute -top-2.5 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full bg-support-gold text-on-surface font-caption text-[11px] font-bold tracking-wide uppercase shadow-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">workspace_premium</span>
+        Best Value
+      </div>
+<div class="w-full flex justify-center h-4 mt-1">
+<span class="bg-warning-bg text-warning font-caption text-[11px] font-bold px-2 py-0.5 rounded-full">+1,500 BONUS</span>
+</div>
+<!-- Coin Graphic Stack (Chest/Treasure Stack) -->
+<div class="relative w-14 h-12 flex items-center justify-center my-1">
+<svg class="w-12 h-12" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="16" cy="32" fill="#C58500" rx="12" ry="5.5"></ellipse>
+<ellipse cx="16" cy="30" fill="#FFD166" rx="12" ry="5.5"></ellipse>
+<ellipse cx="32" cy="32" fill="#C58500" rx="12" ry="5.5"></ellipse>
+<ellipse cx="32" cy="30" fill="#FFD166" rx="12" ry="5.5"></ellipse>
+<ellipse cx="24" cy="24" fill="#C58500" rx="14" ry="6"></ellipse>
+<ellipse cx="24" cy="22" fill="#FFD166" rx="14" ry="6"></ellipse>
+<ellipse cx="24" cy="15" fill="#FFE599" rx="14" ry="6"></ellipse>
+<polygon fill="#C58500" points="24,10 25.8,13 29,13 26.5,15.2 27.5,18.5 24,16.5 20.5,18.5 21.5,15.2 19,13 22.2,13"></polygon>
+</svg>
+</div>
+<div class="text-center my-1">
+<p class="font-title text-title font-bold text-text-primary">5,000</p>
+<p class="font-caption text-caption text-text-secondary font-medium -mt-1">Coins</p>
+</div>
+<div class="w-full mt-2 py-2 px-3 rounded-full bg-surface-alt flex items-center justify-center text-center">
+<span class="font-label text-label font-bold text-text-primary">Rs 1,799</span>
+</div>
+</div>
+</div>
+<!-- Trust & Security Note -->
+<div class="flex items-center justify-center gap-2 mt-space-lg mb-space-sm px-4 text-center">
+<span class="material-symbols-outlined text-[18px] text-text-tertiary">verified_user</span>
+<p class="font-caption text-caption text-text-tertiary">
+      Payments processed via Google Play or App Store. Coins never expire.
+    </p>
+</div>
+<!-- Bottom Fixed Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-md px-margin pt-3 pb-8 shadow-xl flex flex-col items-center">
+<div class="w-full max-w-[393px] flex flex-col">
+<button class="w-full h-[52px] rounded-full bg-primary text-on-primary font-label text-label font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.99] transition-transform" id="buy-button" type="button">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span id="buy-button-text">Buy 500 coins - Rs 199</span>
+</button>
+<p class="font-caption text-[11px] text-text-tertiary text-center mt-1.5 font-medium">
+        Encrypted &amp; secure 1-tap checkout
+      </p>
+</div>
+</div>
+</div>
+<script>
+  function selectPack(coins, price, clickedCard) {
+    // Reset all cards
+    const cards = document.querySelectorAll('.pack-card');
+    cards.forEach(card => {
+      card.classList.remove('bg-surface-container-low', 'ring-2', 'ring-primary');
+      card.classList.add('bg-surface');
+      
+      // Update amount text color
+      const titleEl = card.querySelector('p.font-title');
+      if (titleEl) {
+        titleEl.classList.remove('text-primary');
+        titleEl.classList.add('text-text-primary');
+      }
+
+      // Update button fill
+      const btnWrapper = card.querySelector('div.rounded-full.mt-2');
+      const btnText = btnWrapper ? btnWrapper.querySelector('span') : null;
+      if (btnWrapper && btnText) {
+        btnWrapper.classList.remove('bg-primary');
+        btnWrapper.classList.add('bg-surface-alt');
+        btnText.classList.remove('text-on-primary');
+        btnText.classList.add('text-text-primary');
+      }
+    });
+
+    // Apply active state to selected card
+    clickedCard.classList.remove('bg-surface');
+    clickedCard.classList.add('bg-surface-container-low', 'ring-2', 'ring-primary');
+
+    const activeTitle = clickedCard.querySelector('p.font-title');
+    if (activeTitle) {
+      activeTitle.classList.remove('text-text-primary');
+      activeTitle.classList.add('text-primary');
+    }
+
+    const activeBtnWrapper = clickedCard.querySelector('div.rounded-full.mt-2');
+    const activeBtnText = activeBtnWrapper ? activeBtnWrapper.querySelector('span') : null;
+    if (activeBtnWrapper && activeBtnText) {
+      activeBtnWrapper.classList.remove('bg-surface-alt');
+      activeBtnWrapper.classList.add('bg-primary');
+      activeBtnText.classList.remove('text-text-primary');
+      activeBtnText.classList.add('text-on-primary');
+    }
+
+    // Format formatted price
+    const formattedPrice = price >= 1000 ? price.toLocaleString('en-IN') : price;
+    const formattedCoins = coins >= 1000 ? coins.toLocaleString('en-IN') : coins;
+
+    // Update bottom primary action CTA
+    const buyButtonText = document.getElementById('buy-button-text');
+    if (buyButtonText) {
+      buyButtonText.textContent = `Buy ${formattedCoins} coins - Rs ${formattedPrice}`;
+    }
+  }
+</script></main></body></html>

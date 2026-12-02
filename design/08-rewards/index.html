@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Kumbh+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-primary": "#bec2ff", "primary": "#1e28e8", "surface-bright": "#fbf8ff", "on-secondary": "#ffffff", "tertiary": "#902b00", "secondary": "#3a45e2", "surface-container": "#eeecfb", "on-background": "#1a1b25", "control-border": "#8B92BE", "inverse-on-surface": "#f1effe", "support-gold": "#FFD166", "on-error-container": "#93000a", "danger": "#CE2020", "primary-fixed": "#e0e0ff", "on-surface-variant": "#454556", "outline-variant": "#c5c5d9", "success-bg": "#E3F4E9", "danger-bg": "#FBE5E5", "on-secondary-fixed": "#00036b", "tertiary-fixed": "#ffdbd0", "surface": "#FFFFFF", "on-primary-fixed": "#00026c", "surface-dim": "#dad8e7", "on-tertiary-fixed-variant": "#832700", "on-primary-container": "#e3e3ff", "inverse-surface": "#2f2f3a", "primary-container": "#3f4bff", "warning": "#A75906", "support-strong": "#C58500", "on-secondary-container": "#fffbff", "secondary-fixed-dim": "#bec2ff", "on-secondary-fixed-variant": "#1e28ce", "surface-alt": "#ECECF8", "tertiary-container": "#b93a00", "text-secondary": "#45475F", "success": "#0E7C3A", "text-primary": "#0C0D1F", "on-tertiary-fixed": "#390c00", "surface-container-low": "#f4f2ff", "on-tertiary-container": "#ffded4", "secondary-fixed": "#e0e0ff", "text-tertiary": "#6A6C85", "primary-fixed-dim": "#bec2ff", "accent-tint": "#E6E8FF", "tertiary-fixed-dim": "#ffb59d", "surface-container-highest": "#e3e1ef", "surface-tint": "#3541f7", "secondary-container": "#5561fc", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "error-container": "#ffdad6", "background": "#F4F4FC", "on-primary-fixed-variant": "#0e18e2", "error": "#ba1a1a", "surface-variant": "#e3e1ef", "surface-container-high": "#e9e6f5", "border": "#DCDDF0", "on-error": "#ffffff", "on-tertiary": "#ffffff", "outline": "#757588", "warning-bg": "#FAEFE1", "on-surface": "#1a1b25" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "12px", "space-xs": "4px", "margin": "20px", "space-xl": "24px", "space-sm": "8px", "gutter": "12px", "space-2xl": "32px", "space-lg": "16px" }, fontFamily: { "body": ["Kumbh Sans"], "caption": ["Kumbh Sans"], "display": ["Anton"], "title": ["Kumbh Sans"], "label": ["Kumbh Sans"] }, fontSize: { "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "caption": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "display": ["32px", { "lineHeight": "40px", "fontWeight": "700" }], "title": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label": ["14px", { "lineHeight": "20px", "fontWeight": "500" }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100vh;margin:0;padding:0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><style>body { min-height: max(884px, 100dvh); }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body text-text-primary antialiased min-h-screen flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/95 backdrop-blur-xl shadow-[0_1px_3px_rgba(12,13,31,0.05)] pt-safe"><div class="flex items-center justify-between h-16 px-space-lg"><h1 class="font-title text-title text-text-primary tracking-tight font-semibold">Rewards</h1><div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-support-gold text-text-primary shadow-sm"><span class="material-symbols-outlined text-[18px] text-text-primary fill-1">monetization_on</span><span class="font-label text-label font-bold leading-none">120</span></div></div></header><main class="flex-1 w-full bg-background pt-16 pb-20"><div class="flex flex-col w-full pb-8">
+<!-- Content Container with 20px edge margins -->
+<div class="flex flex-col gap-5 px-margin">
+<!-- 1. Focal Card - Daily Check-in Streak -->
+<section class="relative overflow-hidden rounded-[20px] bg-gradient-to-br from-[#3F4BFF] to-[#3742E0] text-on-primary p-5 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.12)]">
+<!-- Ambient light effect -->
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-3">
+<!-- Badge & Header -->
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-[16px] text-support-gold" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-caption text-caption text-on-primary tracking-wider uppercase font-semibold">Daily Streak</span>
+</div>
+<span class="font-label text-label text-white/80">3 Days Active</span>
+</div>
+<div>
+<h2 class="font-display text-display text-white tracking-wide uppercase leading-none">Day 3 Streak</h2>
+<p class="font-body text-body text-white/90 mt-1">Check in daily to earn bonus coins &amp; unlock episodes.</p>
+</div>
+<!-- 7-Day Stepper Grid -->
+<div class="grid grid-cols-7 gap-1.5 pt-2 pb-1">
+<!-- Day 1: Claimed -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/25 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px] text-white font-bold">check</span>
+</div>
+<span class="font-caption text-caption text-white/80 text-[11px] leading-tight">+5</span>
+<span class="font-caption text-caption text-white/70 text-[10px]">D1</span>
+</div>
+<!-- Day 2: Claimed -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/25 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px] text-white font-bold">check</span>
+</div>
+<span class="font-caption text-caption text-white/80 text-[11px] leading-tight">+5</span>
+<span class="font-caption text-caption text-white/70 text-[10px]">D2</span>
+</div>
+<!-- Day 3: Today Active -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-support-gold flex items-center justify-center shadow-md shadow-black/10 scale-105">
+<span class="material-symbols-outlined text-[22px] text-text-primary" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+<span class="font-caption text-caption text-support-gold font-bold text-[11px] leading-tight">+10</span>
+<span class="font-caption text-caption text-support-gold font-bold text-[10px]">Today</span>
+</div>
+<!-- Day 4: Upcoming -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+<span class="font-label text-label text-white/90 font-semibold text-xs">4</span>
+</div>
+<span class="font-caption text-caption text-white/60 text-[11px] leading-tight">+10</span>
+<span class="font-caption text-caption text-white/50 text-[10px]">D4</span>
+</div>
+<!-- Day 5: Upcoming -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+<span class="font-label text-label text-white/90 font-semibold text-xs">5</span>
+</div>
+<span class="font-caption text-caption text-white/60 text-[11px] leading-tight">+15</span>
+<span class="font-caption text-caption text-white/50 text-[10px]">D5</span>
+</div>
+<!-- Day 6: Upcoming -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+<span class="font-label text-label text-white/90 font-semibold text-xs">6</span>
+</div>
+<span class="font-caption text-caption text-white/60 text-[11px] leading-tight">+20</span>
+<span class="font-caption text-caption text-white/50 text-[10px]">D6</span>
+</div>
+<!-- Day 7: Super Bonus -->
+<div class="flex flex-col items-center gap-1.5">
+<div class="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-support-gold">stars</span>
+</div>
+<span class="font-caption text-caption text-support-gold font-bold text-[11px] leading-tight">+40</span>
+<span class="font-caption text-caption text-white/50 text-[10px]">D7</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[52px] mt-1 bg-support-gold active:bg-amber-400 text-text-primary font-label text-label font-bold rounded-full shadow-md flex items-center justify-center gap-2 transition-transform active:scale-[0.98]" id="claim-streak-btn" type="button">
+<span class="material-symbols-outlined text-[20px] text-text-primary" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span>Check In +10 Coins</span>
+</button>
+</div>
+</section>
+<!-- 2. Card - Watch Ads, Earn Coins -->
+<section class="bg-surface rounded-[20px] p-5 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex flex-col gap-4">
+<div class="flex items-start gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-accent-tint flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px] text-primary" style="font-variation-settings: 'FILL' 1;">smart_display</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h3 class="font-title text-title text-text-primary leading-snug truncate">Watch Ads, Earn Coins</h3>
+<span class="px-2.5 py-0.5 rounded-full bg-accent-tint text-primary font-caption text-caption font-semibold flex-shrink-0">
+              2 of 5 today
+            </span>
+</div>
+<p class="font-body text-body text-text-secondary text-sm leading-relaxed mt-1">
+            Quick 30s sponsor video to get free episode unlocks immediately.
+          </p>
+</div>
+</div>
+<!-- Progress Section -->
+<div class="flex flex-col gap-1.5 pt-1">
+<div class="flex justify-between items-center text-xs font-caption text-text-tertiary">
+<span>Daily ad quota</span>
+<span class="font-semibold text-text-primary">40% completed</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-300" style="width: 40%;"></div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[52px] bg-primary active:bg-secondary text-on-primary font-label text-label font-bold rounded-full shadow-[0_4px_14px_rgba(63,75,255,0.3)] flex items-center justify-center gap-2 transition-transform active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+<span>Watch Ad +15 Coins</span>
+</button>
+</section>
+<!-- 3. Section - Daily Tasks & Quests -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<h2 class="font-title text-title text-text-primary">Daily Tasks &amp; Quests</h2>
+</div>
+<span class="font-caption text-caption text-text-tertiary">Resets 00:00</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Task 1: Notifications -->
+<div class="bg-surface rounded-xl p-4 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex items-center gap-3">
+<div class="w-11 h-11 rounded-full bg-accent-tint flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px] text-primary">notifications_active</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label text-label font-bold text-text-primary truncate">Turn on notifications</h4>
+<p class="font-caption text-caption text-text-tertiary truncate">Never miss new release episodes</p>
+<div class="mt-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-support-gold text-text-primary font-caption text-caption font-bold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span>+20 Coins</span>
+</div>
+</div>
+<button class="h-10 px-5 rounded-full bg-accent-tint text-primary hover:bg-primary-fixed active:bg-primary active:text-on-primary font-label text-label font-bold flex-shrink-0 flex items-center justify-center transition-colors" type="button">
+            Go
+          </button>
+</div>
+<!-- Task 2: Watch 3 episodes -->
+<div class="bg-surface rounded-xl p-4 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex items-center gap-3">
+<div class="w-11 h-11 rounded-full bg-accent-tint flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px] text-primary">movie</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label text-label font-bold text-text-primary truncate">Watch 3 episodes today</h4>
+<div class="flex items-center gap-2 mt-1">
+<div class="w-20 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 66%;"></div>
+</div>
+<span class="font-caption text-caption text-text-secondary text-xs">2 of 3</span>
+</div>
+<div class="mt-1.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-support-gold text-text-primary font-caption text-caption font-bold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span>+15 Coins</span>
+</div>
+</div>
+<button class="h-10 px-4 rounded-full bg-accent-tint text-primary hover:bg-primary-fixed font-label text-label font-bold flex-shrink-0 flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span>Play</span>
+</button>
+</div>
+<!-- Task 3: Share series -->
+<div class="bg-surface rounded-xl p-4 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex items-center gap-3">
+<div class="w-11 h-11 rounded-full bg-accent-tint flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px] text-primary">share</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label text-label font-bold text-text-primary truncate">Share a series with friends</h4>
+<p class="font-caption text-caption text-text-tertiary truncate">Earn when they watch EP 1</p>
+<div class="mt-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-support-gold text-text-primary font-caption text-caption font-bold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<span>+10 Coins</span>
+</div>
+</div>
+<button class="h-10 px-5 rounded-full bg-accent-tint text-primary hover:bg-primary-fixed font-label text-label font-bold flex-shrink-0 flex items-center justify-center transition-colors" type="button">
+            Go
+          </button>
+</div>
+</div>
+</section>
+<!-- 4. Featured Story Preview Card -->
+<section class="relative rounded-[20px] overflow-hidden bg-surface shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)]">
+<div class="relative w-full h-44 bg-cover bg-center" data-alt="Cinematic romantic scene on an illuminated Mumbai penthouse terrace at sunset. An elegant Indian couple dressed in royal burgundy raw silk saree and black sherwani look affectionately at each other with warm candlelight lanterns and twinkling cityscape behind them." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAISOhuVOOEm8ZBO-xcTNheLjiU-NBJRlZJ6KhpXz8Ulr80Way0Pq6H5smpHGiXz8B0rHgzjHPHsTRywI4PqMUke40bKLT7TvVwT5vGSj7bT-MoGEC9h7K1RhZWxehnzz9ERT29IIi60YOpzWh4YDsUEW9VGYLMJ78Lj4D3TwaGQ3L63fegMESYZrfZweJhludDzjt6j56KEpzzrGivYxWg88Ty97ul57QZgq5en9X-IsoX9gTKWWTzrj8DwpVQe2hI')">
+<div class="absolute inset-0 bg-gradient-to-t from-text-primary/90 via-text-primary/30 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 flex items-end justify-between text-white">
+<div class="min-w-0">
+<span class="px-2.5 py-0.5 rounded-full bg-support-gold text-text-primary font-caption text-caption font-bold uppercase text-[10px] tracking-wider">Unlock with Coins</span>
+<h3 class="font-title text-title font-semibold text-white leading-tight truncate mt-1">Doli Sajake Rakhna</h3>
+<p class="font-caption text-caption text-white/80">Episode 14 now ready</p>
+</div>
+<button class="h-10 px-4 rounded-full bg-white text-text-primary font-label text-label font-bold flex items-center gap-1 shadow-sm flex-shrink-0" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">lock_open</span>
+<span>Unlock</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 5. VIP Banner / Bottom prompt -->
+<section class="rounded-[20px] bg-surface-container p-4 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-support-gold flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[22px] text-text-primary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="min-w-0">
+<h4 class="font-label text-label font-bold text-text-primary truncate">Unlimited Drama Pass</h4>
+<p class="font-caption text-caption text-text-secondary text-xs truncate">Stream all 800+ shows ad-free</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-1 font-label text-label font-bold text-primary flex-shrink-0 hover:underline" href="#">
+<span>Get VIP</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</section>
+</div>
+</div>
+<script>
+  (function() {
+    const claimBtn = document.getElementById('claim-streak-btn');
+    if (claimBtn) {
+      claimBtn.addEventListener('click', function() {
+        if (!this.classList.contains('opacity-60')) {
+          this.classList.add('opacity-60');
+          this.innerHTML = '<span class="material-symbols-outlined text-[20px] text-text-primary">check_circle</span><span>Claimed for Today!</span>';
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 bg-surface shadow-[0_-2px_12px_rgba(12,13,31,0.04)] pb-safe" data-active-classes="text-primary-container"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-caption text-caption mt-0.5">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 transition-colors text-primary-container" data-path="rewards" href="#"><span class="material-symbols-outlined text-[24px]">featured_seasonal_and_gifts</span><span class="font-caption text-caption mt-0.5">Rewards</span></a><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="my-list" href="#"><span class="material-symbols-outlined text-[24px]">bookmark</span><span class="font-caption text-caption mt-0.5">My List</span></a><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-caption text-caption mt-0.5">Profile</span></a></div></nav></body></html>

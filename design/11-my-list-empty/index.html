@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Kumbh+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "secondary-container": "#5561fc", "surface-tint": "#3541f7", "surface-variant": "#e3e1ef", "surface-container-high": "#e9e6f5", "on-secondary-fixed": "#00036b", "on-tertiary-container": "#ffded4", "surface-container-low": "#f4f2ff", "error": "#ba1a1a", "tertiary": "#902b00", "surface-dim": "#dad8e7", "on-primary-container": "#e3e3ff", "on-tertiary-fixed": "#390c00", "text-tertiary": "#6A6C85", "primary-fixed-dim": "#bec2ff", "danger-bg": "#FBE5E5", "error-container": "#ffdad6", "on-secondary-fixed-variant": "#1e28ce", "primary": "#1e28e8", "on-tertiary-fixed-variant": "#832700", "on-surface": "#1a1b25", "warning-bg": "#FAEFE1", "secondary-fixed-dim": "#bec2ff", "secondary-fixed": "#e0e0ff", "surface": "#FFFFFF", "danger": "#CE2020", "support-strong": "#C58500", "secondary": "#3a45e2", "background": "#F4F4FC", "on-primary": "#ffffff", "inverse-on-surface": "#f1effe", "on-error-container": "#93000a", "text-primary": "#0C0D1F", "text-secondary": "#45475F", "on-surface-variant": "#454556", "on-secondary-container": "#fffbff", "on-tertiary": "#ffffff", "tertiary-fixed": "#ffdbd0", "inverse-surface": "#2f2f3a", "border": "#DCDDF0", "tertiary-fixed-dim": "#ffb59d", "success": "#0E7C3A", "surface-container-lowest": "#ffffff", "surface-container": "#eeecfb", "on-primary-fixed": "#00026c", "on-primary-fixed-variant": "#0e18e2", "primary-fixed": "#e0e0ff", "outline-variant": "#c5c5d9", "accent-tint": "#E6E8FF", "on-background": "#1a1b25", "warning": "#A75906", "on-secondary": "#ffffff", "outline": "#757588", "tertiary-container": "#b93a00", "surface-bright": "#fbf8ff", "inverse-primary": "#bec2ff", "surface-alt": "#ECECF8", "on-error": "#ffffff", "control-border": "#8B92BE", "surface-container-highest": "#e3e1ef", "success-bg": "#E3F4E9", "primary-container": "#3f4bff", "support-gold": "#FFD166" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "24px", "space-xs": "4px", "space-md": "12px", "space-2xl": "32px", "gutter": "12px", "space-lg": "16px", "margin": "20px", "space-sm": "8px" }, fontFamily: { "body": ["Kumbh Sans"], "label": ["Kumbh Sans"], "caption": ["Kumbh Sans"], "display": ["Anton"], "title": ["Kumbh Sans"] }, fontSize: { "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "caption": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "display": ["32px", { "lineHeight": "40px", "fontWeight": "700" }], "title": ["20px", { "lineHeight": "28px", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100vh;margin:0;padding:0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}body{min-height:max(884px,100dvh);}</style></head><body class="bg-background font-body text-text-primary antialiased min-h-screen flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_3px_rgba(12,13,31,0.05)] pt-safe"><div class="flex items-center justify-between h-14 px-margin"><h1 class="font-title text-title text-text-primary tracking-tight">My List</h1><div class="flex items-center gap-space-sm"><div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container rounded-full text-support-strong font-label text-caption font-semibold shadow-sm"><span class="material-symbols-outlined text-[16px] text-support-strong">monetization_on</span><span>120</span></div><button aria-label="Search" class="w-10 h-10 rounded-full flex items-center justify-center text-text-secondary hover:text-text-primary hover:bg-surface-alt transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button></div></div></header><main class="flex-1 w-full bg-background pt-14 pb-20"><div class="flex flex-col w-full pb-8">
+<!-- Subtitle Context Note directly beneath shell's header -->
+<div class="px-margin pt-2 pb-3">
+<p class="font-body text-label text-text-secondary">
+      Pick up right where you left off
+    </p>
+</div>
+<!-- Segmented Control / Tabs -->
+<div class="px-margin mb-5">
+<div aria-label="My List filters" class="flex items-center p-1 bg-surface-alt rounded-full shadow-inner" role="tablist">
+<!-- Saved Segment (Active) -->
+<button aria-controls="panel-saved" aria-selected="true" class="flex-1 flex items-center justify-center gap-1.5 h-10 rounded-full bg-primary-container text-on-primary font-label text-label font-semibold shadow-[0_2px_8px_rgba(63,75,255,0.25)] transition-all" id="tab-saved" onclick="switchTab('saved')" role="tab">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span>Saved (0)</span>
+</button>
+<!-- History Segment (Inactive) -->
+<button aria-controls="panel-history" aria-selected="false" class="flex-1 flex items-center justify-center gap-1.5 h-10 rounded-full text-text-secondary font-label text-label font-medium hover:text-text-primary transition-all" id="tab-history" onclick="switchTab('history')" role="tab">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>History (0)</span>
+</button>
+</div>
+</div>
+<!-- Main Body Content: Cozy Empty State Card -->
+<div aria-labelledby="tab-saved" class="px-margin mb-7" id="panel-saved" role="tabpanel">
+<div class="bg-surface rounded-[20px] p-5 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex flex-col items-center text-center">
+<!-- Photography Anchor with Soft Morning Atmosphere -->
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 bg-surface-container shadow-sm">
+<img alt="A cosy living room corner with a comfortable modern sofa with soft patterned Indian cushion, a warm ceramic cup of steaming chai on a wooden side table next to a smartphone resting face up, gentle warm golden morning sunlight streaming through sheer curtains" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXLKmDjQRmdRhYQ8w_mKSlqJY44jv7_G7l7xlFcQiQAYamVPn-nnP9Mjtvb-k5qzYLuNzn1cxMMV1kl1yeQfXYhv4Tkup7MUHanafSwX41GSIUmcW4WLAYf3EudE9cps0ayPtCo_6oS8tnpp0i_sSjkXhxzW7u5lWq9vjXLvTGsgLWSeSfUg5ETYhEuFqJqBnyvC2oRAsoceImn700-yQ6axiWgCdBOnshJpPU5PI-QsYZ4z3BaLri2PyphSxNnMYz"/>
+<!-- Ambient Warm Film Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-text-primary/40 via-transparent to-transparent pointer-events-none"></div>
+<div class="absolute bottom-3 left-3 bg-surface/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-support-strong text-[15px]" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+<span class="font-caption text-caption text-text-primary font-medium">Your Cozy Drama Corner</span>
+</div>
+</div>
+<!-- Heading -->
+<h2 class="font-title text-[24px] leading-[30px] font-bold text-text-primary mb-2">
+        Nothing saved yet
+      </h2>
+<!-- Subtext - Sized and tuned for easy readability -->
+<p class="font-body text-body text-text-secondary max-w-[280px] mb-6 leading-relaxed">
+        Tap <span class="inline-flex items-center text-primary-container font-semibold"><span class="material-symbols-outlined text-[16px] mx-0.5" style="font-variation-settings: 'FILL' 1;">bookmark_add</span> Save</span> on any drama to build your personal watchlist.
+      </p>
+<!-- Primary Action Button: 52px pill in Ultramarine -->
+<a class="w-full h-[52px] rounded-full bg-primary-container hover:bg-secondary text-on-primary font-label text-body font-semibold flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(63,75,255,0.32)] active:scale-[0.98] transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+<span>Browse Series</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Secondary Tab Empty View (History, hidden by default) -->
+<div aria-labelledby="tab-history" class="px-margin mb-7 hidden" id="panel-history" role="tabpanel">
+<div class="bg-surface rounded-[20px] p-6 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-accent-tint flex items-center justify-center text-primary-container mb-4">
+<span class="material-symbols-outlined text-[32px]">play_circle</span>
+</div>
+<h2 class="font-title text-[22px] font-bold text-text-primary mb-2">No watch history</h2>
+<p class="font-body text-body text-text-secondary mb-5">Stories you begin watching will show up right here.</p>
+<button class="h-11 px-6 rounded-full bg-surface-alt text-primary-container font-label text-label font-semibold" onclick="switchTab('saved')">
+        Go to Saved
+      </button>
+</div>
+</div>
+<!-- Recommended For You Section -->
+<div class="flex flex-col">
+<!-- Section Header -->
+<div class="flex items-center justify-between px-margin mb-3">
+<div>
+<h3 class="font-title text-title text-text-primary tracking-tight">Popular Dramas to Start</h3>
+<p class="font-caption text-caption text-text-tertiary">Most-loved by viewers this week</p>
+</div>
+<a class="font-label text-label font-semibold text-primary-container flex items-center hover:opacity-80 transition-opacity" href="#">
+<span>View all</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Drama Cards Stack -->
+<div class="flex flex-col gap-3 px-margin">
+<!-- Card 1: The Bride Who Came Back -->
+<div class="bg-surface rounded-[20px] p-3 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex gap-3.5 items-center relative group">
+<!-- 3:4 Vertical Poster Image -->
+<div class="relative w-[88px] h-[116px] rounded-[14px] overflow-hidden flex-shrink-0 bg-surface-container">
+<img alt="The Bride Who Came Back drama cover poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrB25HOrWI-FIDXZW4ac1Dv08N9wgbktmfMzA255k8olQW57EibXHPjg1--eSsiVzyOBC_doxoq2wRq6VC3iWk158XkrTL2gtSfgKF8hSi2TgOivt-q6izym9LGXjbCaG4d59NNuFd1_pbX1uGifjmJVRSYfhE2jr3yEOjAvnY3s868FtA5j4RPN2nFzj_rPXCi1mpAn6kxUHijminXPJ3nvNztE-e25ZHWM0cdICO8JEPg"/>
+<!-- Episode Pill on Poster -->
+<div class="absolute bottom-1.5 left-1.5 bg-inverse-surface/85 backdrop-blur-xs text-on-primary px-1.5 py-0.5 rounded-full font-caption text-[11px] leading-tight flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[11px] text-support-gold">bolt</span>
+<span>60 EP</span>
+</div>
+</div>
+<!-- Details Column -->
+<div class="flex-1 min-w-0 pr-1">
+<div class="inline-flex items-center px-2 py-0.5 bg-success-bg text-success rounded-full font-caption text-[11px] font-semibold mb-1">
+            Free EP 1-10
+          </div>
+<h4 class="font-title text-[17px] leading-[22px] font-semibold text-text-primary truncate">
+            The Bride Who Came Back
+          </h4>
+<p class="font-body text-caption text-text-secondary line-clamp-1 mt-0.5 mb-2.5">
+            Royal drama, family secrets &amp; sweet revenge
+          </p>
+<!-- Interactive Action Row -->
+<div class="flex items-center gap-2">
+<button aria-label="Save The Bride Who Came Back" class="save-btn inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full bg-accent-tint text-primary-container font-label text-caption font-semibold hover:bg-primary-container hover:text-on-primary transition-all active:scale-95" onclick="toggleSave(this, 'The Bride Who Came Back')">
+<span class="material-symbols-outlined text-[16px] save-icon">bookmark_add</span>
+<span class="save-label">Save</span>
+</button>
+<a aria-label="Play trailer" class="inline-flex items-center gap-1 h-9 px-3 rounded-full text-text-secondary hover:text-text-primary hover:bg-surface-alt font-label text-caption font-medium transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span>Watch</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Millionaire in Disguise -->
+<div class="bg-surface rounded-[20px] p-3 shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex gap-3.5 items-center relative group">
+<!-- 3:4 Vertical Poster Image -->
+<div class="relative w-[88px] h-[116px] rounded-[14px] overflow-hidden flex-shrink-0 bg-surface-container">
+<img alt="Millionaire in Disguise drama cover poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrD5kw2CDXUfVIN8IpMzZcsMjjiLx8cMQPLB2COME4Nt04Mb4M8w4t1D9mhWfgVEFSDTuf4A4PA6q6ohkFM1kTig-vXlfQQfMSKtyzIuRKt04vQk7uzyosqjlVKsPUoii0fb5-jS-0tm_eNg28L3hUQH8PdYzt-kCBNhHl9gYh1bnfwJs2TZkzLL_1RfNg2H3JtMiZ-hzyA024Q8Tqbnfn-YHtfjjFoJaKDUCxphup_D978"/>
+<!-- Episode Pill on Poster -->
+<div class="absolute bottom-1.5 left-1.5 bg-inverse-surface/85 backdrop-blur-xs text-on-primary px-1.5 py-0.5 rounded-full font-caption text-[11px] leading-tight flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[11px] text-accent-tint">check_circle</span>
+<span>40 EP</span>
+</div>
+</div>
+<!-- Details Column -->
+<div class="flex-1 min-w-0 pr-1">
+<div class="inline-flex items-center px-2 py-0.5 bg-surface-container text-primary font-caption text-[11px] font-semibold mb-1">
+            Complete Series
+          </div>
+<h4 class="font-title text-[17px] leading-[22px] font-semibold text-text-primary truncate">
+            Millionaire in Disguise
+          </h4>
+<p class="font-body text-caption text-text-secondary line-clamp-1 mt-0.5 mb-2.5">
+            Billionaire heir tests true love in Mumbai
+          </p>
+<!-- Interactive Action Row -->
+<div class="flex items-center gap-2">
+<button aria-label="Save Millionaire in Disguise" class="save-btn inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full bg-accent-tint text-primary-container font-label text-caption font-semibold hover:bg-primary-container hover:text-on-primary transition-all active:scale-95" onclick="toggleSave(this, 'Millionaire in Disguise')">
+<span class="material-symbols-outlined text-[16px] save-icon">bookmark_add</span>
+<span class="save-label">Save</span>
+</button>
+<a aria-label="Play trailer" class="inline-flex items-center gap-1 h-9 px-3 rounded-full text-text-secondary hover:text-text-primary hover:bg-surface-alt font-label text-caption font-medium transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+<span>Watch</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Toast Notification on Quick Save Interaction -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300" id="toast">
+<div class="bg-inverse-surface text-inverse-on-surface px-4 py-2 rounded-full shadow-lg flex items-center gap-2 font-label text-caption font-medium">
+<span class="material-symbols-outlined text-support-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="toast-message">Added to My List</span>
+</div>
+</div>
+</div>
+<script>
+  // Tab Switching Micro-interaction
+  function switchTab(type) {
+    const savedTab = document.getElementById('tab-saved');
+    const historyTab = document.getElementById('tab-history');
+    const savedPanel = document.getElementById('panel-saved');
+    const historyPanel = document.getElementById('panel-history');
+
+    if (type === 'saved') {
+      savedTab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-[0_2px_8px_rgba(63,75,255,0.25)]');
+      savedTab.classList.remove('text-text-secondary');
+      savedTab.setAttribute('aria-selected', 'true');
+      
+      historyTab.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-[0_2px_8px_rgba(63,75,255,0.25)]');
+      historyTab.classList.add('text-text-secondary');
+      historyTab.setAttribute('aria-selected', 'false');
+
+      savedPanel.classList.remove('hidden');
+      historyPanel.classList.add('hidden');
+    } else {
+      historyTab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-[0_2px_8px_rgba(63,75,255,0.25)]');
+      historyTab.classList.remove('text-text-secondary');
+      historyTab.setAttribute('aria-selected', 'true');
+      
+      savedTab.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-[0_2px_8px_rgba(63,75,255,0.25)]');
+      savedTab.classList.add('text-text-secondary');
+      savedTab.setAttribute('aria-selected', 'false');
+
+      historyPanel.classList.remove('hidden');
+      savedPanel.classList.add('hidden');
+    }
+  }
+
+  // Quick Save micro-interaction with toast feedback
+  let savedCount = 0;
+  function toggleSave(btn, title) {
+    const icon = btn.querySelector('.save-icon');
+    const label = btn.querySelector('.save-label');
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toast-message');
+
+    const isSaved = btn.getAttribute('data-saved') === 'true';
+
+    if (!isSaved) {
+      btn.setAttribute('data-saved', 'true');
+      btn.classList.remove('bg-accent-tint', 'text-primary-container');
+      btn.classList.add('bg-primary-container', 'text-on-primary');
+      icon.textContent = 'bookmark';
+      icon.style.fontVariationSettings = "'FILL' 1";
+      label.textContent = 'Saved';
+      
+      savedCount++;
+      toastMsg.textContent = 'Saved "' + title + '" to your list!';
+    } else {
+      btn.setAttribute('data-saved', 'false');
+      btn.classList.remove('bg-primary-container', 'text-on-primary');
+      btn.classList.add('bg-accent-tint', 'text-primary-container');
+      icon.textContent = 'bookmark_add';
+      icon.style.fontVariationSettings = "'FILL' 0";
+      label.textContent = 'Save';
+
+      savedCount = Math.max(0, savedCount - 1);
+      toastMsg.textContent = 'Removed from your list';
+    }
+
+    // Update Saved count on Tab pill
+    const savedTabSpan = document.querySelector('#tab-saved span:last-child');
+    if (savedTabSpan) {
+      savedTabSpan.textContent = 'Saved (' + savedCount + ')';
+    }
+
+    // Show Toast
+    toast.classList.remove('opacity-0');
+    setTimeout(() => {
+      toast.classList.add('opacity-0');
+    }, 2200);
+  }
+
+  // Align active state with shell's bottom tab bar
+  document.addEventListener('DOMContentLoaded', () => {
+    const listTab = document.querySelector('nav a[data-path="my-list"]');
+    if (listTab) {
+      listTab.classList.remove('text-text-tertiary');
+      listTab.classList.add('text-primary-container', 'font-semibold');
+      const icon = listTab.querySelector('.material-symbols-outlined');
+      if (icon) {
+        icon.style.fontVariationSettings = "'FILL' 1";
+      }
+    }
+  });
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_-2px_12px_rgba(12,13,31,0.06)] pb-safe" data-active-classes="text-primary-container font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-caption text-caption mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="rewards" href="#"><span class="material-symbols-outlined text-[24px]">featured_seasonal_and_gifts</span><span class="font-caption text-caption mt-0.5">Rewards</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 transition-colors text-primary-container font-semibold" data-path="my-list" href="#"><span class="material-symbols-outlined text-[24px]">bookmark</span><span class="font-caption text-caption mt-0.5">My List</span></a><a class="flex flex-col items-center justify-center min-w-[72px] min-h-[48px] py-1 text-text-tertiary transition-colors hover:text-text-primary" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-caption text-caption mt-0.5">Profile</span></a></div></nav></body></html>

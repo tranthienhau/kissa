@@ -1,0 +1,159 @@
+[
+ {
+  "name": "welcome-hero",
+  "file": "assets/images/welcome-hero.jpg",
+  "role": "hero",
+  "screens": [
+   "welcome"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "hero-wedding",
+  "file": "assets/images/hero-wedding.jpg",
+  "role": "cover",
+  "screens": [
+   "home"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "continue-haveli",
+  "file": "assets/images/continue-haveli.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "home"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "continue-office",
+  "file": "assets/images/continue-office.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "home"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-bride-letter",
+  "file": "assets/images/poster-bride-letter.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "series-detail",
+   "my-list",
+   "search"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-mother-in-law",
+  "file": "assets/images/poster-mother-in-law.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "home",
+   "my-list"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-second-wife",
+  "file": "assets/images/poster-second-wife.jpg",
+  "role": "cover",
+  "screens": [
+   "player",
+   "episodes-sheet",
+   "my-list"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-millionaire",
+  "file": "assets/images/poster-millionaire.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "home",
+   "my-list"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-runaway-bride",
+  "file": "assets/images/poster-runaway-bride.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "search"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "poster-brides-revenge",
+  "file": "assets/images/poster-brides-revenge.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "search"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "couple-rooftop",
+  "file": "assets/images/couple-rooftop.jpg",
+  "role": "hero",
+  "screens": [
+   "vip",
+   "search"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "empty-sofa-chai",
+  "file": "assets/images/empty-sofa-chai.jpg",
+  "role": "illustration",
+  "screens": [
+   "my-list-empty"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "avatar-sunita",
+  "file": "assets/images/avatar-sunita.jpg",
+  "role": "avatar",
+  "screens": [
+   "profile"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "staircase-confrontation",
+  "file": "assets/images/staircase-confrontation.jpg",
+  "role": "thumbnail",
+  "screens": [
+   "series-detail"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ },
+ {
+  "name": "rooftop-night",
+  "file": "assets/images/rooftop-night.jpg",
+  "role": "cover",
+  "screens": [
+   "series-detail"
+  ],
+  "source": "stitch",
+  "prompt": "harvested from the Stitch screen (real photo style)"
+ }
+]

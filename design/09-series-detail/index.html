@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&family=Anton&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton:wght@100..900&family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed": "#00026c", "surface": "#FFFFFF", "success-bg": "#E3F4E9", "secondary-fixed-dim": "#bec2ff", "border": "#DCDDF0", "support-gold": "#FFD166", "secondary": "#3a45e2", "primary": "#1e28e8", "inverse-surface": "#2f2f3a", "accent-tint": "#E6E8FF", "on-secondary-container": "#fffbff", "surface-tint": "#3541f7", "surface-variant": "#e3e1ef", "surface-container-high": "#e9e6f5", "on-secondary-fixed": "#00036b", "warning-bg": "#FAEFE1", "tertiary-fixed": "#ffdbd0", "support-strong": "#C58500", "on-secondary-fixed-variant": "#1e28ce", "control-border": "#8B92BE", "on-tertiary-fixed": "#390c00", "surface-container": "#eeecfb", "primary-fixed-dim": "#bec2ff", "surface-container-lowest": "#ffffff", "tertiary-container": "#b93a00", "primary-container": "#3f4bff", "text-secondary": "#45475F", "on-background": "#1a1b25", "primary-fixed": "#e0e0ff", "on-surface-variant": "#454556", "secondary-container": "#5561fc", "danger": "#CE2020", "on-error-container": "#93000a", "text-primary": "#0C0D1F", "text-tertiary": "#6A6C85", "danger-bg": "#FBE5E5", "inverse-primary": "#bec2ff", "outline-variant": "#c5c5d9", "surface-dim": "#dad8e7", "warning": "#A75906", "secondary-fixed": "#e0e0ff", "tertiary": "#902b00", "outline": "#757588", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#832700", "on-primary-container": "#e3e3ff", "on-primary": "#ffffff", "surface-container-low": "#f4f2ff", "on-primary-fixed-variant": "#0e18e2", "on-tertiary-container": "#ffded4", "on-surface": "#1a1b25", "tertiary-fixed-dim": "#ffb59d", "on-error": "#ffffff", "surface-bright": "#fbf8ff", "surface-container-highest": "#e3e1ef", "on-tertiary": "#ffffff", "inverse-on-surface": "#f1effe", "background": "#F4F4FC", "surface-alt": "#ECECF8", "success": "#0E7C3A", "error": "#ba1a1a", "error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "12px", "space-2xl": "32px", "space-lg": "16px", "margin": "20px", "space-md": "12px", "space-xs": "4px", "space-sm": "8px", "space-xl": "24px" }, "fontFamily": { "caption": ["Kumbh Sans"], "title": ["Kumbh Sans"], "body": ["Kumbh Sans"], "label": ["Kumbh Sans"], "display": ["Anton"] }, "fontSize": { "caption": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "title": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "display": ["32px", { "lineHeight": "40px", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#F4F4FC;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body text-body text-text-primary min-h-screen flex flex-col antialiased selection:bg-accent-tint selection:text-primary"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-14 px-margin flex items-center justify-between"><button aria-label="Go Back" class="w-11 h-11 -ml-space-xs rounded-full flex items-center justify-center text-text-primary hover:bg-surface-alt active:scale-95 transition-transform" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex-1 px-space-sm text-center truncate"><span class="font-title text-title text-text-primary truncate block">Series Detail View</span></div><div class="flex items-center gap-space-xs"><button aria-label="Share drama series" class="w-11 h-11 rounded-full flex items-center justify-center text-text-primary hover:bg-surface-alt active:scale-95 transition-transform" type="button"><span class="material-symbols-outlined text-[22px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-14 pb-safe bg-background"><div class="flex flex-col w-full pb-10">
+<!-- Hero Poster & Header Overlay -->
+<div class="relative w-full aspect-[3/4] max-h-[460px] overflow-hidden bg-inverse-surface">
+<img class="w-full h-full object-cover object-top" data-alt="Young Indian woman in an intricately embroidered crimson red bridal lehenga with royal antique gold kundan jewelry, holding an unfolded emotional letter in a candlelit sandstone palace hallway, tears in her eyes, cinematic dramatic warm lighting, 8k photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLkn1QdZVRxNVH_lOEJ9I8xIErZAknFYbE6F8835BYL1PjQyfrXlpIVvboYIHPA6am5wf-42Qiq-JRbQGziLwVDwlQQmgShROXwq0dQ2145g5ugWEnIqUifag4X-TDW46PDMMmMTmQ10dctB8q8GwvUNzwmjfO170-vhKXjY7V9Cp2hLdZ_PhRokeeyVHeSfGvuzaUKVQboTPQzwaPTMFlSNBXO_jWuPRna0Wnuy054nLYMSUEGdmAOrol-_e7GkJZ"/>
+<!-- Cinematic Gradient Veil -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-inverse-surface/40 to-black/50 pointer-events-none"></div>
+<!-- Top Action Overlay (Quick Back and Share) -->
+<div class="absolute top-4 inset-x-0 px-margin flex items-center justify-between z-10">
+<button aria-label="Back" class="w-11 h-11 rounded-full bg-text-primary/60 backdrop-blur-md flex items-center justify-center text-surface active:scale-90 transition-transform shadow-md" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Share drama" class="w-11 h-11 rounded-full bg-text-primary/60 backdrop-blur-md flex items-center justify-center text-surface active:scale-90 transition-transform shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]">share</span>
+</button>
+</div>
+</div>
+<!-- Poster Floating Badge & Ambient Details -->
+<div class="absolute bottom-5 inset-x-0 px-margin flex items-end justify-between z-10">
+<div class="flex items-center gap-space-xs bg-surface/90 backdrop-blur-md px-3 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-support-strong text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-label text-text-primary font-bold">4.8</span>
+<span class="font-caption text-caption text-text-tertiary">/ 5.0</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface/90 backdrop-blur-md px-3 py-1.5 rounded-full shadow-sm text-text-secondary font-label text-label">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_fire_department</span>
+<span class="font-semibold text-text-primary">2.1M</span>
+<span class="text-caption text-text-tertiary">Plays</span>
+</div>
+</div>
+</div>
+<!-- Main Information Container -->
+<div class="px-margin flex flex-col pt-space-lg gap-space-xl">
+<!-- Title & Metadata -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded-full bg-accent-tint text-primary font-caption text-caption font-semibold">
+          FREE EP 1–10
+        </span>
+<span class="px-2.5 py-0.5 rounded-full bg-success-bg text-success font-caption text-caption font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Completed
+        </span>
+</div>
+<h1 class="font-display text-display uppercase tracking-wider text-text-primary leading-tight mt-1">
+        THE BRIDE WHO CAME BACK
+      </h1>
+<p class="font-label text-label text-text-secondary flex items-center gap-2">
+<span>60 Episodes</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span>Romance</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span>Revenge</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span class="font-medium text-text-primary">Hindi</span>
+</p>
+</div>
+<!-- Primary Actions Row -->
+<div class="flex items-center gap-space-sm">
+<button class="flex-1 h-[52px] rounded-full bg-primary-container text-on-primary font-label text-[16px] font-bold flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(63,75,255,0.25)] active:scale-[0.98] transition-transform" type="button">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>Play EP 1</span>
+</button>
+<button aria-label="Add to My List" class="w-[52px] h-[52px] rounded-full bg-surface text-text-primary flex items-center justify-center shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] active:scale-95 transition-transform" id="save-series-btn" onclick="this.classList.toggle('text-primary'); const icon = this.querySelector('span'); icon.innerText = icon.innerText === 'bookmark' ? 'bookmark_added' : 'bookmark';" type="button">
+<span class="material-symbols-outlined text-[24px]">bookmark</span>
+</button>
+</div>
+<!-- Story Synopsis -->
+<div class="bg-surface rounded-xl p-space-lg shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-title text-[17px] font-bold text-text-primary">Storyline</span>
+<span class="material-symbols-outlined text-text-tertiary text-[20px]">auto_awesome</span>
+</div>
+<p class="font-body text-body text-text-secondary leading-relaxed pt-1">
+        Abandoned on her wedding night with only a cold letter, Meera disappears without a trace. Five years later, she returns as the ruthless majority stakeholder of the Singhania Empire. Now, her ex-husband must answer for the betrayal.
+      </p>
+</div>
+<!-- Episodes Strip & Section -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div class="flex items-center gap-2">
+<h2 class="font-title text-[18px] font-bold text-text-primary">Episodes</h2>
+<span class="font-label text-label text-text-tertiary">(60)</span>
+</div>
+<span class="font-caption text-caption text-primary font-bold">1–10 Free to Watch</span>
+</div>
+<!-- Episode Slider/Strip -->
+<div class="flex items-center gap-space-sm overflow-x-auto pb-2 -mx-margin px-margin scrollbar-none">
+<!-- Episode 1 Active Card -->
+<button class="flex-shrink-0 w-28 bg-surface rounded-xl p-3 flex flex-col justify-between h-28 text-left shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] active:scale-95 transition-transform" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="px-2 py-0.5 rounded-full bg-success-bg text-success font-caption text-[11px] font-bold">FREE</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div>
+<span class="font-label text-label text-text-primary font-bold block">EP 1</span>
+<span class="font-caption text-[12px] text-text-tertiary">2m 45s</span>
+</div>
+</button>
+<!-- Episode 2 Card -->
+<button class="flex-shrink-0 w-28 bg-surface rounded-xl p-3 flex flex-col justify-between h-28 text-left shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] active:scale-95 transition-transform" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="px-2 py-0.5 rounded-full bg-success-bg text-success font-caption text-[11px] font-bold">FREE</span>
+<span class="material-symbols-outlined text-text-tertiary text-[20px]">play_circle</span>
+</div>
+<div>
+<span class="font-label text-label text-text-primary font-bold block">EP 2</span>
+<span class="font-caption text-[12px] text-text-tertiary">2m 30s</span>
+</div>
+</button>
+<!-- Episode 3 Card -->
+<button class="flex-shrink-0 w-28 bg-surface rounded-xl p-3 flex flex-col justify-between h-28 text-left shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)] active:scale-95 transition-transform" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="px-2 py-0.5 rounded-full bg-success-bg text-success font-caption text-[11px] font-bold">FREE</span>
+<span class="material-symbols-outlined text-text-tertiary text-[20px]">play_circle</span>
+</div>
+<div>
+<span class="font-label text-label text-text-primary font-bold block">EP 3</span>
+<span class="font-caption text-[12px] text-text-tertiary">2m 55s</span>
+</div>
+</button>
+<!-- Episode 11 Locked Card -->
+<button class="flex-shrink-0 w-28 bg-surface-alt/70 rounded-xl p-3 flex flex-col justify-between h-28 text-left active:scale-95 transition-transform" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="px-2 py-0.5 rounded-full bg-surface text-text-tertiary font-caption text-[11px] font-semibold">VIP</span>
+<span class="material-symbols-outlined text-support-strong text-[18px]">lock</span>
+</div>
+<div>
+<span class="font-label text-label text-text-secondary font-bold block">EP 11</span>
+<span class="font-caption text-[12px] text-text-tertiary">10 Coins</span>
+</div>
+</button>
+<!-- Episode 12 Locked Card -->
+<button class="flex-shrink-0 w-28 bg-surface-alt/70 rounded-xl p-3 flex flex-col justify-between h-28 text-left active:scale-95 transition-transform" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="px-2 py-0.5 rounded-full bg-surface text-text-tertiary font-caption text-[11px] font-semibold">VIP</span>
+<span class="material-symbols-outlined text-support-strong text-[18px]">lock</span>
+</div>
+<div>
+<span class="font-label text-label text-text-secondary font-bold block">EP 12</span>
+<span class="font-caption text-[12px] text-text-tertiary">10 Coins</span>
+</div>
+</button>
+</div>
+<!-- VIP Banner Promotion -->
+<div class="bg-gradient-to-r from-inverse-surface via-[#252538] to-inverse-surface rounded-xl p-space-lg flex items-center justify-between shadow-md">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-support-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-label text-label text-support-gold font-bold uppercase tracking-wider text-[12px]">VIP PASS</span>
+</div>
+<p class="font-label text-label text-surface font-semibold text-[15px]">Unlock all 60 episodes</p>
+<span class="font-caption text-caption text-surface-variant text-[12px]">Watch non-stop without coins</span>
+</div>
+<button class="h-10 px-space-md rounded-full bg-support-gold text-text-primary font-label text-label font-bold flex items-center gap-1 active:scale-95 transition-transform shadow-sm whitespace-nowrap" type="button">
+<span>Get VIP</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Recommendations Section -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<div class="flex items-center justify-between">
+<h2 class="font-title text-[18px] font-bold text-text-primary">You May Also Like</h2>
+<span class="font-label text-label text-primary font-semibold flex items-center">
+          See All <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</span>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Rec Card 1 -->
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-surface shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)]">
+<img class="w-full h-full object-cover" data-alt="Intimate romantic moment between a stylish modern Indian couple standing on an upscale penthouse rooftop balcony overlooking Mumbai city lights and sea link bridge at twilight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFMS4J0zdOq9C2xntePjcAttw7yKskobiEqQG6swmqG96icmhXsEoOu3sH7YzSolgTxV3JvVqW6kjEuAzK5DsjGWDjlxXxX6VVYOHOEO7yYXKKy7Rq7kSZzAx3lCY9-VqTnG6SeXNeCtiRqgRv-dwJz3oIS8Lm1uAckT-uSKT2m66eWr7K57yDdX-4ryNUVdTqIEw-98Zx1VORhrlLCM2MWPEssenmd83DIEzwJIqzELz_I8sfopqI2Uje0sExEUYn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-text-primary/70 backdrop-blur-sm text-surface font-caption text-[11px] font-medium">
+              45 Episodes
+            </span>
+</div>
+<span class="font-label text-label font-bold text-text-primary line-clamp-1">Secret Billionaire Heiress</span>
+<span class="font-caption text-caption text-text-tertiary">Romance • Family</span>
+</div>
+<!-- Rec Card 2 -->
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-surface shadow-[0_1px_2px_rgba(12,13,31,0.04),0_8px_24px_rgba(12,13,31,0.06)]">
+<img class="w-full h-full object-cover" data-alt="Intense high-drama confrontation inside a lavish Indian mansion living room between a stern matriarch in an emerald green silk saree and an ambitious handsome son in a dark blue kurta." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLj3hpxyGcbYGCRzGwG4GApn0nGf6ipghmF1qYb6exv1Cfoq6ot0Eba43yItK5IJQvFvZyNunr2nkc4ilKG3QmIDqgiVFxqBXDnjvSOccgaWVETGRzqQRbNXnONabDeALjL3-GjBwCNMSffq58ZgXB6NrxNtHwNxcJpTvL77h6EWgsU9ECVEaqsXbLqlyTi7c_CxoZsAxOkcPbUExpPv1u9swuujLObMWR0r9dT6HnwHfzJxJ8YnXtpfZOX88fR5hG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-text-primary/70 backdrop-blur-sm text-surface font-caption text-[11px] font-medium">
+              72 Episodes
+            </span>
+</div>
+<span class="font-label text-label font-bold text-text-primary line-clamp-1">The Royal Betrayal</span>
+<span class="font-caption text-caption text-text-tertiary">Thriller • Power</span>
+</div>
+</div>
+</div>
+</div>
+</div></main></body></html>
