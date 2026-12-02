@@ -12,7 +12,7 @@ import { useT } from '../i18n';
 import { useApp, type Lang } from '../store';
 import { colors, font, radius, fill } from '../theme/tokens';
 
-const logo = require('../../assets/icon.png');
+const logo = require('../../assets/logo-mark.png');
 
 export default function Welcome() {
   const router = useRouter();
@@ -26,7 +26,7 @@ export default function Welcome() {
     <View style={{ flex: 1, backgroundColor: colors.text }} testID="welcome">
       <StatusBar style="light" />
       <Image source={img.welcomeHero} style={fill} resizeMode="cover" />
-      <LinearGradient colors={['rgba(12,13,31,0.55)', 'rgba(12,13,31,0)']} style={[styles.top, { height: insets.top + 120 }]} />
+      <View style={[styles.top, { height: insets.top + 72 }]} />
       <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.8)', '#0C0D1F']} locations={[0, 0.35, 0.7]} style={styles.bottomFade} />
 
       <View style={[styles.brand, { top: insets.top + 12 }]}>
@@ -65,7 +65,8 @@ export default function Welcome() {
 }
 
 const styles = StyleSheet.create({
-  top: { position: 'absolute', left: 0, right: 0, top: 0 },
+  // Plain scrims: the first screen stays cheap to draw on software-rendered emulators.
+  top: { position: 'absolute', left: 0, right: 0, top: 0, backgroundColor: 'rgba(12,13,31,0.35)' },
   bottomFade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '72%' },
   brand: { position: 'absolute', left: 20, right: 20, flexDirection: 'row', alignItems: 'center', gap: 10 },
   logo: { width: 40, height: 40, borderRadius: 10 },

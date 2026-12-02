@@ -69,7 +69,7 @@ jobs:
           profile: pixel_6
           ram-size: 4096M   # kissa: the 2 GB default emulator died when Home decoded its posters (run 1)
           heap-size: 576M
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu swiftshader_indirect -feature -Vulkan -no-snapshot -noaudio -no-boot-anim   # kissa: Vulkan off, the emulator died 3 runs in a row
           disable-animations: true
           script: bash .github/scripts/capture-emulator.sh expo
 
