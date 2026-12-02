@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { applyPurchase, checkIn, newAccount, signAdToken, unlockWithCoins, verifyAdReward, type Account, type LedgerError } from '../logic/ledger';
+import { applyPurchase, checkIn, dayKey, newAccount, signAdToken, unlockWithCoins, verifyAdReward, type Account, type LedgerError } from '../logic/ledger';
 
 export type Lang = 'en' | 'hi';
 type Progress = { ep: number; pct: number };
@@ -33,10 +33,13 @@ type AppState = {
 };
 
 let seq = 0;
+const DAY = 86400000;
+// Demo account: a returning viewer on a 2-day check-in streak who watched 2 rewarded ads today.
+const seedAccount = (): Account => ({ ...newAccount(120), checkinStreak: 2, lastCheckin: dayKey(Date.now() - DAY), adDay: dayKey(Date.now()), adCoinViewsToday: 2 });
 const token = () => `${Date.now().toString(36)}-${(seq++).toString(36)}`;
 
 export const useApp = create<AppState>((set, get) => ({
-  account: newAccount(120),
+  account: seedAccount(),
   saved: ['bride', 'second-wife', 'mother-in-law', 'millionaire'],
   progress: { bride: { ep: 10, pct: 0.15 }, 'second-wife': { ep: 12, pct: 0.4 }, 'mother-in-law': { ep: 1, pct: 0.3 }, millionaire: { ep: 40, pct: 1 } },
   history: ['bride', 'second-wife', 'mother-in-law', 'millionaire'],
