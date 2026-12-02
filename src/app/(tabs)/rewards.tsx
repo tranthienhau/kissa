@@ -75,8 +75,8 @@ export default function Rewards() {
           <View style={{ flex: 1 }}>
             <T variant="title" style={{ fontSize: 18 }}>Watch ads, earn coins</T>
             <T variant="caption">A 30 s sponsor video, +{AD_COIN_REWARD} coins each</T>
+            <View style={{ alignSelf: 'flex-start', marginTop: 6 }}><Chip label={`${watched} of ${AD_COIN_VIEWS_PER_DAY} today`} /></View>
           </View>
-          <Chip label={`${watched} of ${AD_COIN_VIEWS_PER_DAY} today`} />
         </View>
         <View style={{ marginTop: 12 }}><Progress pct={watched / AD_COIN_VIEWS_PER_DAY} height={6} /></View>
         {adBusy ? (

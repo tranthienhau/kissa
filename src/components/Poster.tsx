@@ -22,7 +22,7 @@ export function Poster({ s, width, onPress, rank, showProgress, testID }: { s: S
         </View>
       </View>
       {showProgress && p ? <View style={{ marginTop: 8 }}><Progress pct={(p.ep - 1 + p.pct) / s.episodes} /></View> : null}
-      <T variant="label" numberOfLines={1} style={{ marginTop: 8 }}>{lang === 'hi' ? s.titleHi : s.title}</T>
+      <T variant="label" numberOfLines={2} style={{ marginTop: 8 }}>{lang === 'hi' ? s.titleHi : s.title}</T>
       <T variant="caption" numberOfLines={1} style={{ color: colors.text3 }}>{s.genres.join(' - ')}</T>
     </ScalePressable>
   );

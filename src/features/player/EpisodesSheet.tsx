@@ -36,7 +36,7 @@ export function EpisodesSheet({ s, current, visible, onClose, onPick, isOpen }: 
             <ScalePressable key={ep} testID={`ep-tile-${ep}`} accessibilityRole="button" accessibilityLabel={`Episode ${ep}${open ? '' : ', locked'}`} onPress={() => onPick(ep)} containerStyle={styles.cell} style={[styles.tile, playing ? styles.playing : open ? styles.open : styles.lockedTile]}>
               <T variant="label" style={{ fontSize: 17, color: playing ? colors.white : open ? colors.text : colors.text3, fontFamily: font.bold }}>{ep}</T>
               {open ? (
-                ep <= FREE_EPISODES && !playing ? <T style={styles.free}>FREE</T> : null
+                ep <= FREE_EPISODES && !playing ? <T style={styles.free} maxFontSizeMultiplier={1}>FREE</T> : null
               ) : (
                 <Icon name="lock" size={12} color={colors.goldStrong} />
               )}
@@ -65,5 +65,5 @@ const styles = StyleSheet.create({
   open: { backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border },
   playing: { backgroundColor: colors.accent },
   lockedTile: { backgroundColor: colors.surfaceAlt },
-  free: { fontFamily: font.bold, fontSize: 9, lineHeight: 11, color: colors.successText, letterSpacing: 0.5 },
+  free: { fontFamily: font.bold, fontSize: 12, lineHeight: 14, color: colors.successText },
 });
