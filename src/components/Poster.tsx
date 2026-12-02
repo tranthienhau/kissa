@@ -2,7 +2,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Image, StyleSheet, View } from 'react-native';
 import { useApp } from '../store';
 import type { Series } from '../data/catalog';
-import { colors, font, radius } from '../theme/tokens';
+import { colors, font, radius, fill } from '../theme/tokens';
 import { Progress } from './Bits';
 import { ScalePressable } from './Pressable';
 import { T } from './Text';
@@ -14,7 +14,7 @@ export function Poster({ s, width, onPress, rank, showProgress, testID }: { s: S
   return (
     <ScalePressable testID={testID} accessibilityRole="button" accessibilityLabel={s.title} onPress={onPress} style={{ width }}>
       <View style={{ width, height: (width * 4) / 3, borderRadius: radius.poster, overflow: 'hidden', backgroundColor: colors.surfaceAlt }}>
-        <Image source={s.poster} style={StyleSheet.absoluteFill} resizeMode="cover" />
+        <Image source={s.poster} style={fill} resizeMode="cover" />
         <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.75)']} style={styles.fade} />
         {rank ? <T style={styles.rank}>{rank}</T> : null}
         <View style={styles.count}>

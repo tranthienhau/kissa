@@ -44,3 +44,7 @@ export const shadow = {
   shadowOffset: { width: 0, height: 8 },
   elevation: 3,
 };
+
+// Full-bleed layer for photos and gradients. Explicit edges + size: StyleSheet.absoluteFill
+// did not size <Image> on Android here (the welcome photo only covered the top third).
+export const fill = { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, width: '100%', height: '100%' } as const;

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Modal, Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { colors, radius } from '../theme/tokens';
+import { colors, radius, fill } from '../theme/tokens';
 import { Icon } from './Icon';
 import { ScalePressable } from './Pressable';
 
@@ -11,7 +11,7 @@ export function Sheet({ visible, onClose, children, testID }: { visible: boolean
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose} statusBarTranslucent>
       <View style={styles.root}>
-        <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="Close" />
+        <Pressable style={fill} onPress={onClose} accessibilityLabel="Close" />
         <View testID={testID} style={[styles.sheet, { paddingBottom: Math.max(insets.bottom, 16) + 8 }]}>
           <View style={styles.handle} />
           <ScalePressable testID="sheet-close" accessibilityRole="button" accessibilityLabel="Close" onPress={onClose} containerStyle={styles.close} style={styles.closeBtn}>

@@ -6,7 +6,7 @@ import { Button } from '../../components/Button';
 import { Icon } from '../../components/Icon';
 import { T } from '../../components/Text';
 import { caption, duration, fmtTime, frame, type Series } from '../../data/catalog';
-import { colors, font, radius } from '../../theme/tokens';
+import { colors, font, radius, fill } from '../../theme/tokens';
 
 /**
  * One full-screen episode page. The POC shows the episode's still frame with a running clock;
@@ -29,7 +29,7 @@ export function EpisodePage({ s, ep, height, active, open, onEnd, onUnlock, bott
 
   return (
     <View style={{ height, backgroundColor: '#000' }} testID={`ep-page-${ep}`}>
-      <Image source={frame(s, ep)} style={StyleSheet.absoluteFill} resizeMode="cover" blurRadius={open ? 0 : 18} />
+      <Image source={frame(s, ep)} style={fill} resizeMode="cover" blurRadius={open ? 0 : 18} />
       <LinearGradient colors={['rgba(12,13,31,0.7)', 'rgba(12,13,31,0)']} style={[styles.fade, { top: 0, height: 180 }]} />
       <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.6)', 'rgba(12,13,31,0.92)']} style={[styles.fade, { bottom: 0, height: 320 }]} />
 

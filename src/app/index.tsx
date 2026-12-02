@@ -10,7 +10,7 @@ import { T } from '../components/Text';
 import { img } from '../data/images';
 import { useT } from '../i18n';
 import { useApp, type Lang } from '../store';
-import { colors, font, radius } from '../theme/tokens';
+import { colors, font, radius, fill } from '../theme/tokens';
 
 const logo = require('../../assets/icon.png');
 
@@ -25,7 +25,7 @@ export default function Welcome() {
   return (
     <View style={{ flex: 1, backgroundColor: colors.text }} testID="welcome">
       <StatusBar style="light" />
-      <Image source={img.welcomeHero} style={StyleSheet.absoluteFill} resizeMode="cover" />
+      <Image source={img.welcomeHero} style={fill} resizeMode="cover" />
       <LinearGradient colors={['rgba(12,13,31,0.55)', 'rgba(12,13,31,0)']} style={[styles.top, { height: insets.top + 120 }]} />
       <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.8)', '#0C0D1F']} locations={[0, 0.35, 0.7]} style={styles.bottomFade} />
 

@@ -12,7 +12,7 @@ import { T } from '../components/Text';
 import { img } from '../data/images';
 import { isVip, VIP_PLANS } from '../logic/ledger';
 import { useApp } from '../store';
-import { colors, font, radius } from '../theme/tokens';
+import { colors, font, radius, fill } from '../theme/tokens';
 
 const PERKS: [IconName, string][] = [
   ['play-circle', 'All episodes of every series'],
@@ -45,8 +45,8 @@ export default function Vip() {
       <StatusBar style="light" />
       <ScrollView contentContainerStyle={{ paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
         <View style={styles.hero}>
-          <Image source={img.coupleRooftop} style={StyleSheet.absoluteFill} resizeMode="cover" />
-          <LinearGradient colors={['rgba(12,13,31,0.35)', 'rgba(12,13,31,0.2)', 'rgba(12,13,31,0.95)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
+          <Image source={img.coupleRooftop} style={fill} resizeMode="cover" />
+          <LinearGradient colors={['rgba(12,13,31,0.35)', 'rgba(12,13,31,0.2)', 'rgba(12,13,31,0.95)']} locations={[0, 0.4, 1]} style={fill} />
           <View style={{ position: 'absolute', top: insets.top + 8, left: 20 }}>
             <RoundIcon testID="vip-close" name="x" label="Close" dark onPress={() => router.back()} />
           </View>

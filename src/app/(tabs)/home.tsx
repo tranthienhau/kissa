@@ -12,7 +12,7 @@ import { GENRES, SERIES, seriesById, type Genre } from '../../data/catalog';
 import { img } from '../../data/images';
 import { useT } from '../../i18n';
 import { useApp } from '../../store';
-import { colors, font, radius, shadow, space } from '../../theme/tokens';
+import { colors, font, radius, shadow, space, fill } from '../../theme/tokens';
 
 export default function Home() {
   const router = useRouter();
@@ -44,8 +44,8 @@ export default function Home() {
 
       <View style={styles.edge}>
         <ScalePressable testID="featured" accessibilityRole="button" accessibilityLabel={featured.title} onPress={() => router.push(`/series/${featured.id}`)} style={styles.hero}>
-          <Image source={img.heroWedding} style={StyleSheet.absoluteFill} resizeMode="cover" />
-          <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.92)']} locations={[0.15, 0.85]} style={StyleSheet.absoluteFill} />
+          <Image source={img.heroWedding} style={fill} resizeMode="cover" />
+          <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.92)']} locations={[0.15, 0.85]} style={fill} />
           <View style={styles.heroBody}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
               <Chip label="NEW" tone="gold" />

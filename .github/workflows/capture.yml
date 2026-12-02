@@ -67,6 +67,8 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_6
+          ram-size: 4096M   # kissa: the 2 GB default emulator died when Home decoded its posters (run 1)
+          heap-size: 576M
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           disable-animations: true
           script: bash .github/scripts/capture-emulator.sh expo

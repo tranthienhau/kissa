@@ -9,7 +9,7 @@ import { ScalePressable } from '../components/Pressable';
 import { T } from '../components/Text';
 import { GENRES, SERIES } from '../data/catalog';
 import { img } from '../data/images';
-import { colors, font, radius, shadow, space } from '../theme/tokens';
+import { colors, font, radius, shadow, space, fill } from '../theme/tokens';
 
 const GENRE_IMG = { Romance: img.coupleRooftop, Family: img.motherInLaw, Revenge: img.bridesRevenge, Billionaire: img.millionaire, Village: img.runawayBride };
 
@@ -55,8 +55,8 @@ export default function Search() {
       <View style={styles.grid}>
         {GENRES.slice(0, 4).map((g) => (
           <ScalePressable key={g} testID={`browse-${g}`} accessibilityRole="button" accessibilityLabel={g} onPress={() => setQ(g)} containerStyle={{ width: '48%' }} style={styles.tile}>
-            <Image source={GENRE_IMG[g]} style={StyleSheet.absoluteFill} resizeMode="cover" />
-            <LinearGradient colors={colors.photoFade} style={StyleSheet.absoluteFill} />
+            <Image source={GENRE_IMG[g]} style={fill} resizeMode="cover" />
+            <LinearGradient colors={colors.photoFade} style={fill} />
             <T style={styles.tileText}>{g}</T>
           </ScalePressable>
         ))}

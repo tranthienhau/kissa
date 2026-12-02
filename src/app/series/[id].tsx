@@ -12,7 +12,7 @@ import { T } from '../../components/Text';
 import { SERIES, seriesById } from '../../data/catalog';
 import { canWatch, FREE_EPISODES } from '../../logic/ledger';
 import { useApp } from '../../store';
-import { colors, radius, space } from '../../theme/tokens';
+import { colors, radius, space, fill } from '../../theme/tokens';
 
 export default function SeriesDetail() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -32,8 +32,8 @@ export default function SeriesDetail() {
       <StatusBar style="light" />
       <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + 24 }} showsVerticalScrollIndicator={false}>
         <View style={styles.poster}>
-          <Image source={s.poster} style={StyleSheet.absoluteFill} resizeMode="cover" />
-          <LinearGradient colors={['rgba(12,13,31,0.45)', 'rgba(12,13,31,0)', 'rgba(244,244,252,0)', colors.bg]} locations={[0, 0.25, 0.75, 1]} style={StyleSheet.absoluteFill} />
+          <Image source={s.poster} style={fill} resizeMode="cover" />
+          <LinearGradient colors={['rgba(12,13,31,0.45)', 'rgba(12,13,31,0)', 'rgba(244,244,252,0)', colors.bg]} locations={[0, 0.25, 0.75, 1]} style={fill} />
           <View style={[styles.topRow, { top: insets.top + 8 }]}>
             <RoundIcon testID="detail-back" name="arrow-left" label="Back" dark onPress={() => router.back()} />
             <RoundIcon testID="detail-share" name="share-2" label="Share" dark onPress={() => useApp.getState().showToast('Link copied - share it on WhatsApp')} />
