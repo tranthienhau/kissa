@@ -50,6 +50,17 @@ jobs:
           cd android && ./gradlew assembleRelease --no-daemon -q --build-cache --parallel -PreactNativeArchitectures=x86_64
           ls -la app/build/outputs/apk/release/
 
+      # kissa: the release build leaves Gradle / Kotlin daemons holding memory, and the emulator
+      # was killed silently (no crash output) as soon as Home decoded its photos. Free that memory
+      # before the emulator boots and show what is left.
+      - name: Free build memory
+        shell: bash
+        run: |
+          (cd android && ./gradlew --stop) || true
+          pkill -f KotlinCompileDaemon || true
+          pkill -f GradleDaemon || true
+          free -m
+
       - name: Install ffmpeg (not preinstalled on ubuntu-latest)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 

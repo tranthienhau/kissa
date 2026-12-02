@@ -21,6 +21,8 @@
 #            prints POC_DEMO_START / POC_DEMO_END with debugPrint; the GIF is cut to that window
 #            (from 0.3 s before START to 0.3 s after END) using logcat epoch times.
 set -euxo pipefail
+# kissa patch: on failure, show whether the host OOM killer took the emulator.
+trap 'rc=$?; if [ $rc -ne 0 ]; then free -m || true; sudo dmesg 2>/dev/null | grep -iE "oom|killed process|out of memory" | tail -20 || true; fi' EXIT
 STACK=${1:?flutter|expo}
 DEVICE=emulator-5554
 REC_LIMIT=180         # seconds (screenrecord max); stops itself and finalizes the mp4 (never kill it). The GIF is cut to the POC_DEMO window, so slow first-launch setup before the walkthrough costs nothing
