@@ -86,7 +86,7 @@ export default function SeriesDetail() {
 }
 
 const styles = StyleSheet.create({
-  poster: { height: 420, backgroundColor: colors.text },
+  poster: { height: 420, backgroundColor: colors.text, overflow: 'hidden' },
   topRow: { position: 'absolute', left: 20, right: 20, flexDirection: 'row', justifyContent: 'space-between' },
   stats: { position: 'absolute', left: 20, bottom: 72, flexDirection: 'row', gap: 8 },
   stat: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.bubble, borderRadius: radius.pill, paddingHorizontal: 12, paddingVertical: 6 },

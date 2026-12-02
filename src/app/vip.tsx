@@ -98,7 +98,7 @@ export default function Vip() {
 }
 
 const styles = StyleSheet.create({
-  hero: { height: 320, justifyContent: 'flex-end', backgroundColor: colors.text },
+  hero: { height: 320, justifyContent: 'flex-end', backgroundColor: colors.text, overflow: 'hidden' },
   heroBody: { padding: 20, paddingBottom: 36 },
   crown: { width: 48, height: 48, borderRadius: 24, backgroundColor: colors.gold, alignItems: 'center', justifyContent: 'center' },
   perk: { width: 34, height: 34, borderRadius: 17, backgroundColor: colors.accentTint, alignItems: 'center', justifyContent: 'center' },
