@@ -8,6 +8,11 @@ name: capture
 on:
   workflow_dispatch:
 
+# One capture at a time: a second dispatch waits instead of racing for the same artifact.
+concurrency:
+  group: capture
+  cancel-in-progress: false
+
 env:
   APP_ID: com.kissa.app         # expo.android.package from app.json
 
