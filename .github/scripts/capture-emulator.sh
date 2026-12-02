@@ -67,6 +67,9 @@ fi
 if [ "$STACK" = expo ]; then
   APP_ID=${APP_ID:-$(node -p "require('./app.json').expo.android.package")}
   adb install -r android/app/build/outputs/apk/release/app-release.apk
+  # kissa patch: stream logcat to the host so the last lines survive if the emulator dies
+  # (runs 1-2 lost the device on the first screen change; capture-tmp/ is in maestro-debug).
+  (adb logcat -v time > capture-tmp/logcat-live.txt 2>&1 &) || true
   # Warm-up launch so neither flow (nor the recording) starts on a cold JS load.
   adb shell monkey -p "$APP_ID" -c android.intent.category.LAUNCHER 1
   sleep 15

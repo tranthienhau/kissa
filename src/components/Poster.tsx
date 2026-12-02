@@ -16,7 +16,7 @@ export function Poster({ s, width, onPress, rank, showProgress, testID }: { s: S
       <View style={{ width, height: (width * 4) / 3, borderRadius: radius.poster, overflow: 'hidden', backgroundColor: colors.surfaceAlt }}>
         <Image source={s.poster} style={fill} resizeMode="cover" />
         <LinearGradient colors={['rgba(12,13,31,0)', 'rgba(12,13,31,0.75)']} style={styles.fade} />
-        {rank ? <T style={styles.rank}>{rank}</T> : null}
+        {rank ? <View style={styles.rankBox}><T style={styles.rank}>{rank}</T></View> : null}
         <View style={styles.count}>
           <T variant="caption" style={{ color: colors.white, fontFamily: font.semibold }}>{showProgress && p ? `EP ${p.ep} / ${s.episodes}` : `${s.episodes} EPs`}</T>
         </View>
@@ -30,6 +30,8 @@ export function Poster({ s, width, onPress, rank, showProgress, testID }: { s: S
 
 const styles = StyleSheet.create({
   fade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '45%' },
-  rank: { position: 'absolute', left: 10, top: 6, fontFamily: font.display, fontSize: 32, lineHeight: 40, color: colors.white, textShadowColor: 'rgba(0,0,0,0.5)', textShadowRadius: 6 },
+  // Rank sits on a solid bubble: a text shadow (Android setShadowLayer) crashed the capture emulator.
+  rankBox: { position: 'absolute', left: 8, top: 8, minWidth: 36, height: 40, borderRadius: 10, backgroundColor: colors.bubble, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
+  rank: { fontFamily: font.display, fontSize: 26, lineHeight: 32, color: colors.white },
   count: { position: 'absolute', left: 8, bottom: 8, backgroundColor: colors.bubble, borderRadius: radius.pill, paddingHorizontal: 10, paddingVertical: 3 },
 });
